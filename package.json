@@ -1,0 +1,31 @@
+{
+  "name": "pdf-overflow-bounty",
+  "version": "1.0.0",
+  "description": "PDF overflow issue bounty - Fix layout problems in report generation",
+  "main": "run-pdf-generation.js",
+  "scripts": {
+    "test": "node run-pdf-generation.js",
+    "generate": "node run-pdf-generation.js",
+    "generate:custom": "node run-pdf-generation.js"
+  },
+  "keywords": [
+    "pdf",
+    "puppeteer",
+    "report",
+    "bounty",
+    "overflow"
+  ],
+  "author": "TrueProfile",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liilmmra/resume-validation-backend"
+  },
+  "bugs": {
+    "url": "https://github.com/liilmmra/resume-validation-backend/issues"
+  }
+}

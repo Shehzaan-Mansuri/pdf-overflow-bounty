@@ -1,0 +1,1736 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrueProfile RV - Candidate Validation Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #525659;
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .report-container {
+        width: 279mm;
+        min-height: 406mm;
+        margin: 40px auto;
+        background-color: white;
+        position: relative;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        overflow: visible; /* Prevent clipping */
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 0;
+        }
+        body {
+          background-color: white;
+          margin: 0;
+        }
+        .report-container {
+          width: 100%;
+          min-height: 100vh;
+          height: auto;
+          margin: 0;
+          border: none;
+          border-radius: 0;
+          page-break-after: always;
+          break-after: page;
+          break-inside: avoid;
+          page-break-inside: avoid;
+          overflow: visible !important;
+        }
+        .report-container:last-child {
+          page-break-after: auto;
+          break-after: auto;
+        }
+
+        /* Critical: Prevent tables and cards from breaking internally */
+        tr,
+        td,
+        th,
+        tbody,
+        thead,
+        .rounded-lg,
+        section {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+
+        a[href]:after {
+          content: none !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+
+      /* Status Pills */
+      .pill-green {
+        background-color: #bbf7d0;
+        color: #166534;
+      }
+      .pill-amber {
+        background-color: #fed7aa;
+        color: #9a3412;
+      }
+      .pill-red {
+        background-color: #fecaca;
+        color: #991b1b;
+      }
+      .pill-gray {
+        background-color: #e5e7eb;
+        color: #374151;
+      }
+      .pill-dark {
+        background-color: #64748b;
+        color: #ffffff;
+      }
+
+      .status-pill {
+        height: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        font-weight: 600;
+        font-size: 0.8rem;
+        width: 100%;
+        max-width: 280px;
+      }
+
+      .status-pill-sm {
+        height: 22px;
+        border-radius: 9999px;
+        padding: 0 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 0.65rem;
+      }
+
+      /* Service Line Colors */
+      .service-line-id {
+        border-left: 6px solid #9333ea !important;
+      }
+      .service-line-employment {
+        border-left: 6px solid #22c55e !important;
+      }
+      .service-line-address {
+        border-left: 6px solid #22c55e !important;
+      }
+      .service-line-education {
+        border-left: 6px solid #ef4444 !important;
+      }
+      .service-line-dnh {
+        border-left: 6px solid #22c55e !important;
+      }
+      .service-line-credit {
+        border-left: 6px solid #22c55e !important;
+      }
+    </style>
+  </head>
+  <body class="text-slate-800">
+    <!-- Floating Download Button -->
+    <div class="fixed bottom-8 right-8 z-50 no-print">
+      <button
+        onclick="window.print()"
+        class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-6 rounded-full shadow-lg flex items-center gap-3 transition-transform hover:scale-105"
+      >
+        <i class="fa-solid fa-file-pdf text-xl"></i>
+        <span>Download Report PDF</span>
+      </button>
+    </div>
+
+    <!-- PAGE 1: Summary -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 border-b border-gray-100 relative">
+        <div class="flex flex-row justify-between items-center gap-6">
+          <div class="flex items-start gap-4">
+            <div
+              class="w-14 h-14 bg-teal-600 rounded-full flex items-center justify-center shrink-0 shadow-sm"
+            >
+              <svg
+                class="w-8 h-8 text-white opacity-90"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.2-2.858.59-4.18M5.55 17.55c.453-.872.955-1.706 1.503-2.492"
+                ></path>
+              </svg>
+            </div>
+            <div>
+              <h1
+                class="text-2xl font-bold text-slate-800 tracking-tight leading-tight"
+              >
+                <span class="text-indigo-600">TRUE PROFILE</span>
+                <span
+                  class="bg-blue-100 text-blue-600 text-[10px] px-1 rounded align-top mt-1 inline-block"
+                  >RV™</span
+                >
+                — <span class="text-blue-600">Candidate Validation</span>
+              </h1>
+              <p class="text-slate-500 text-xs mt-1 font-medium">
+                Final Validation Report • Audit-ready • Digitally timestamped
+              </p>
+            </div>
+          </div>
+          <div class="text-right space-y-1">
+            <p class="text-[10px] font-bold text-slate-700">
+              Report ID:
+              <span class="font-normal text-slate-600">{{ header.reportId }}</span>
+            </p>
+            <p class="text-[10px] font-bold text-slate-700">
+              Validation Date:
+              <span class="font-normal text-slate-600"
+                >{{ header.validationDate }}</span
+              >
+            </p>
+            <div
+              class="mt-1 inline-block bg-gray-100 px-2 py-0.5 rounded text-[10px] font-bold text-slate-600 border border-gray-200"
+            >
+              TrueProfile RV™
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="px-8 py-6 grid grid-cols-12 gap-6 bg-slate-50/50 flex-grow">
+        <div class="col-span-8 space-y-5">
+          <section
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5"
+          >
+            <h2 class="text-base font-bold text-slate-900 mb-4">
+              Candidate Overview
+            </h2>
+            <div class="grid grid-cols-2 gap-y-4 gap-x-4">
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">
+                  Full Name
+                </p>
+                <p class="text-xs text-slate-600">{{ candidateOverview.fullName }}</p>
+              </div>
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">
+                  Candidate ID
+                </p>
+                <p class="text-xs text-slate-600">{{ header.candidateId }}</p>
+              </div>
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">
+                  Date of Birth
+                </p>
+                <p class="text-xs text-slate-600">{{ candidateOverview.dateOfBirth }}</p>
+              </div>
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">
+                  Mobile
+                </p>
+                <p class="text-xs text-slate-600">{{ candidateOverview.phone }}</p>
+              </div>
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">Email</p>
+                <p class="text-xs text-slate-600">{{ candidateOverview.email }}</p>
+              </div>
+              <div>
+                <p class="text-[10px] font-bold text-slate-900 mb-0.5">
+                  Current Address
+                </p>
+                <p class="text-xs text-slate-600 leading-snug">
+                  {{ candidateOverview.currentAddress }}
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5"
+          >
+            <div class="flex justify-between items-center mb-4">
+              <h2 class="text-base font-bold text-slate-900">
+                Validation Summary
+              </h2>
+            </div>
+            <div class="grid grid-cols-1 gap-y-2">
+              <div
+                class="flex justify-between text-[10px] font-bold text-slate-900 mb-1 px-1"
+              >
+                <span>Parameter</span><span class="mr-20">Status</span>
+              </div>
+              {{#each validationSummary}}
+              <div class="flex justify-between items-center py-0.5">
+                <span class="text-xs text-slate-700 font-medium"
+                  >{{ this.serviceName }}</span
+                >
+                <div class="status-pill pill-{{#if (eq this.status 'Green')}}green{{else if (eq this.status 'Red')}}red{{else if (eq this.status 'Amber')}}amber{{else}}gray{{/if}} w-40">
+                  {{ this.status }}
+                </div>
+              </div>
+              {{/each}}
+            </div>
+          </section>
+        </div>
+
+        <div class="col-span-4 space-y-5">
+          <section
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5"
+          >
+            <div class="flex justify-between items-start mb-3">
+              <h2 class="text-xs font-bold text-slate-900">Overall Status</h2>
+              <div class="text-right">
+                <span class="text-[10px] font-bold text-slate-500 block"
+                  >TP Score</span
+                ><span class="text-2xl font-bold text-slate-900"
+                  >{{ overallStatus.tpScore }}</span
+                >
+              </div>
+            </div>
+            <div
+              class="text-3xl font-bold {{#if (eq overallStatus.status 'Green')}}text-green-600{{else if (eq overallStatus.status 'Red')}}text-red-600{{else if (eq overallStatus.status 'Amber')}}text-amber-600{{else}}text-gray-600{{/if}} mb-4 tracking-tight"
+            >
+              {{ overallStatus.status }}
+            </div>
+            <div class="mb-4">
+              <h3 class="text-[10px] font-bold text-slate-900 mb-2">
+                Key Flags
+              </h3>
+              <ul
+                class="text-[10px] text-slate-700 space-y-1 list-disc list-inside marker:text-slate-400"
+              >
+                {{#each keyFlags}}
+                <li>{{ this }}</li>
+                {{/each}}
+              </ul>
+            </div>
+            <div>
+              <p class="text-[10px] text-slate-500">Validated By</p>
+              <p class="text-xs font-bold text-slate-900">TrueProfile RV™</p>
+            </div>
+          </section>
+
+          <section class="bg-slate-50 rounded-lg border border-gray-200 p-5">
+            <h2 class="text-xs font-bold text-slate-900 mb-3">Audit Trail</h2>
+            <ul class="text-[10px] text-slate-600 space-y-1.5">
+              <li>
+                <span class="font-semibold text-slate-700">Engine:</span> {{ auditTrail.engine }}
+              </li>
+              <li>
+                <span class="font-semibold text-slate-700">Mode:</span> {{ auditTrail.mode }}
+              </li>
+              <li>
+                <span class="font-semibold text-slate-700">Timestamp:</span>
+                {{ auditTrail.timestamp }}
+              </li>
+              <li>
+                <span class="font-semibold text-slate-700">Generated By:</span>
+                {{ auditTrail.generatedBy.system }} - {{ auditTrail.generatedBy.company }}
+              </li>
+              </li>
+            </ul>
+          </section>
+
+          <section
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5"
+          >
+            <h2 class="text-xs font-bold text-slate-900 mb-3">
+              Attached Documents
+            </h2>
+            <ul
+              class="text-[10px] text-slate-700 space-y-1.5 list-disc list-inside marker:text-slate-400"
+            >
+              {{#each documents}}
+              <li>{{ this.name }} <span class="text-slate-500">({{ this.type }})</span></li>
+              {{/each}}
+            </ul>
+          </section>
+        </div>
+
+        <section
+          class="col-span-12 bg-white rounded-lg shadow-sm border border-gray-200 p-5"
+        >
+          <h2 class="text-base font-bold text-slate-900 mb-2">Summary</h2>
+          <p class="text-xs text-slate-700 leading-relaxed text-justify">
+            {{ summary }}
+          </p>
+        </section>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential, Electronically generated</p>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-slate-800 no-underline"
+            >www.trueprofile.io</a
+          ><span class="text-slate-300">•</span
+          ><a href="#" class="hover:text-slate-800 no-underline"
+            >support@trueprofile.io</a
+          >
+        </div>
+        <p>Page 1 of 8</p>
+      </footer>
+    </div>
+
+    <!-- PAGE 2: ID Check -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">
+            {{ candidateOverview.fullName }}
+          </h1>
+          <p class="text-xs text-slate-500 mt-0.5">{{ header.candidateId }}</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow">
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 service-line-id p-6 h-full"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-6">ID Check</h1>
+          <div class="overflow-x-auto mb-10">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-gray-200">
+                  <th
+                    class="pb-3 text-xs font-bold text-slate-900 uppercase tracking-wide w-1/4"
+                  >
+                    Document Type
+                  </th>
+                  <th
+                    class="pb-3 text-xs font-bold text-slate-900 uppercase tracking-wide w-1/6"
+                  >
+                    Digilocker
+                  </th>
+                  <th
+                    class="pb-3 text-xs font-bold text-slate-900 uppercase tracking-wide w-1/3"
+                  >
+                    Document Number
+                  </th>
+                  <th
+                    class="pb-3 text-xs font-bold text-slate-900 uppercase tracking-wide w-1/4"
+                  >
+                    Status
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="text-xs text-slate-700"></tbody>
+              <tbody class="text-xs text-slate-700">
+                {{#each validations.kyc.documents}}
+                <tr
+                  class="border-b border-gray-50 last:border-0 hover:bg-slate-50 transition-colors"
+                >
+                  <td class="py-4 font-medium">{{ this.type }}</td>
+                  <td class="py-4">Digilocker</td>
+                  <td class="py-4 font-mono">{{ this.number }}</td>
+                  <td class="py-4">
+                    <div
+                      class="status-pill pill-{{#if (eq this.status 'Verified')}}green{{else}}red{{/if}} w-32 mx-0 h-6 text-[10px]"
+                    >
+                      {{ this.status }}
+                    </div>
+                  </td>
+                </tr>
+                {{/each}}
+                      {{ item.status }}
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="border-t border-gray-100 my-6"></div>
+          <div>
+            <h2 class="text-base font-bold text-slate-900 mb-6">
+              Fetched Details
+            </h2>
+            <div class="space-y-8">
+                {{#each validations.kyc.documents}}
+              <div class="bg-slate-50 rounded p-4 border border-slate-100">
+              <h3
+                class="text-sm font-bold text-slate-800 mb-4 pb-2 border-b border-slate-200"
+              >
+                {{ this.type }}:
+              </h3>
+              <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                {{#each this.details}}
+                <div>
+                <p
+                  class="text-[10px] font-bold text-slate-500 uppercase mb-1"
+                >
+                  {{ this.title }}
+                </p>
+                <p class="text-xs font-bold text-slate-800">{{ this.title }}</p>
+                </div>
+                <div class="md:col-span-3">
+                <p
+                  class="text-[10px] font-bold text-slate-500 uppercase mb-1"
+                >
+                  Value
+                </p>
+                <p class="text-xs text-slate-700">{{ this.value }}</p>
+                </div>
+                {{/each}}
+              </div>
+              </div>
+              {{/each}}
+            </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 2 of 8</p>
+      </footer>
+    </div>
+
+    <!-- PAGE 3: Employment Verification -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">
+            {{ candidateOverview.fullName }}
+          </h1>
+          <p class="text-xs text-slate-500 mt-0.5">{{ header.candidateId }}</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow">
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 service-line-employment p-6 h-full"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-6">
+            Employment Verification
+          </h1>
+          <div class="mb-8 border border-gray-200 rounded-lg overflow-hidden">
+            <div
+              class="bg-white px-5 py-3 border-b border-gray-100 flex items-center gap-2"
+            >
+              <div class="w-1 h-4 bg-blue-500 rounded-full"></div>
+              <h2 class="text-sm font-bold text-slate-800">Validation Chart</h2>
+            </div>
+            <div class="p-0 overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-gray-50 border-b border-gray-100">
+              <th
+                class="pl-5 py-3 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+              >
+                Company
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/6"
+              >
+                Candidate Claim
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/6"
+              >
+                UAN Record
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/6"
+              >
+                Status
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+              >
+                Remarks
+              </th>
+            </tr>
+          </thead>
+          <tbody class="text-xs text-slate-700 bg-white">
+            {{#each validations.employment.comparisons}}
+            <tr class="border-b border-gray-50">
+            <td class="pl-5 py-4 font-medium">{{ this.companyName }}</td>
+            <td class="py-4">{{ this.claimedPeriod }}</td>
+            <td class="py-4">{{ this.uanRecord }}</td>
+            <td class="py-4">
+              <div class="status-pill {{#if (eq this.status 'Green')}}pill-green{{else if (eq this.status 'Red')}}pill-red{{else if (eq this.status 'Amber')}}pill-amber{{else}}pill-gray{{/if}} w-24 h-6 text-[10px]">
+              {{ this.status }}
+              </div>
+            </td>
+            <td class="py-4 leading-relaxed text-[11px]">
+              {{ this.remarks }}
+            </td>
+            </tr>
+            {{/each}}
+          </tbody>
+              </table>
+            </div>
+          </div>
+
+          {{#if validations.uan.uanRecords}}
+          <div
+          class="mb-8 border border-slate-200 rounded-lg overflow-hidden bg-slate-50/50"
+          >
+          <div
+            class="bg-slate-100 px-5 py-3 border-b border-slate-200 flex items-center gap-2"
+          >
+            <div class="w-1 h-4 bg-slate-500 rounded-full"></div>
+            <h2 class="text-sm font-bold text-slate-700">UAN Records</h2>
+          </div>
+          <div class="p-0 overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-50">
+              <th
+                class="pl-5 py-3 text-[10px] font-bold text-slate-500 uppercase tracking-wide w-1/3"
+              >
+                Establishment
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase tracking-wide w-1/4"
+              >
+                Member ID
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase tracking-wide w-1/5"
+              >
+                Date of Joining
+              </th>
+              <th
+                class="py-3 text-[10px] font-bold text-slate-500 uppercase tracking-wide w-1/5"
+              >
+                Date of Exit
+              </th>
+              </tr>
+            </thead>
+            <tbody class="text-xs text-slate-600">
+              {{#each validations.uan.employmentData}}
+              <tr
+              class="border-b border-slate-100 last:border-0 hover:bg-white transition-colors"
+              >
+              <td class="pl-5 py-4 font-medium pr-2">
+                {{ this.establishment_name }}
+              </td>
+              <td class="py-4 pr-2 font-mono text-slate-500">
+                {{ this.member_id }}
+              </td>
+              <td class="py-4 pr-2 font-mono">{{ this.date_of_joining }}</td>
+                <td class="py-4 pr-2 font-mono">{{#if this.date_of_exit}}{{ this.date_of_exit }}{{else}}N/A{{/if}}</td>
+              </tr>
+              {{/each}}
+            </tbody>
+            </table>
+          </div>
+          </div>
+          {{/if}}
+
+          {{#each validations.employment.comparisons}}
+          {{#if this.PF_Deductions}}
+          <div
+          class="mb-8 rounded-lg overflow-hidden border border-blue-100 bg-sky-50/30"
+          >
+            <div class="px-5 py-4 border-b border-blue-100 bg-white">
+              <h2 class="text-base font-bold text-slate-900">
+            Remittance - EPFO
+              </h2>
+            </div>
+            <div class="p-5">
+              <h3 class="text-sm font-bold text-slate-900 mb-4">
+            {{ this.companyName }}
+              </h3>
+
+              <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-y-2 gap-x-8 mb-6 text-xs"
+              >
+            <div class="flex items-center gap-2">
+            <span class="font-bold text-slate-900"
+              >Organization Type:</span
+            ><span class="text-slate-600">{{ this.Establishment_Details.organization_type }}</span>
+            </div>
+            <div class="flex items-center gap-2">
+            <span class="font-bold text-slate-900">Member ID:</span
+            ><span class="text-slate-600 font-mono"
+              >{{ this.Establishment_Details.member_id }}</span
+            >
+            </div>
+            <div class="flex items-center gap-2">
+            <span class="font-bold text-slate-900">Service Period:</span
+            ><span class="text-slate-600">{{ this.Establishment_Details.service_period }}</span>
+            </div>
+              </div>
+
+              <div class="mb-6">
+            <h4 class="text-xs font-bold text-slate-900 mb-2">
+            Last Contribution
+            </h4>
+            <div
+            class="bg-white rounded border border-gray-200 overflow-hidden"
+            >
+            <table class="w-full text-left">
+              <thead class="bg-gray-50 border-b border-gray-200">
+              <tr>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Month-Year
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Employee Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Employer Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Pension Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Description
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700 text-right"
+            >
+              Status
+            </th>
+              </tr>
+              </thead>
+              <tbody class="text-[10px] text-slate-600">
+              {{#each this.PF_Deductions}}
+              <tr class="border-b border-gray-100">
+            <td class="px-3 py-2 font-mono">{{ this.month_year }}</td>
+            <td class="px-3 py-2">{{ this.employee_share }}</td>
+            <td class="px-3 py-2">{{ this.employer_share }}</td>
+            <td class="px-3 py-2">{{ this.pension_share }}</td>
+            <td class="px-3 py-2">{{ this.description }}</td>
+            <td class="px-3 py-2 text-right">
+              <div class="status-pill-sm pill-{{#if (eq this.status 'Credited')}}green{{else}}red{{/if}}">{{ this.status }}</div>
+            </td>
+              </tr>
+              {{/each}}
+              </tbody>
+            </table>
+            </div>
+              </div>
+
+              <div>
+            <h4 class="text-xs font-bold text-slate-900 mb-2">
+            Latest Contribution
+            </h4>
+            <div
+            class="bg-white rounded border border-gray-200 overflow-hidden"
+            >
+            <table class="w-full text-left">
+              <thead class="bg-gray-50 border-b border-gray-200">
+              <tr>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Month-Year
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Employee Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Employer Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Pension Share
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700"
+            >
+              Description
+            </th>
+            <th
+              class="px-3 py-2 text-[10px] font-bold text-slate-700 text-right"
+            >
+              Status
+            </th>
+              </tr>
+              </thead>
+              <tbody class="text-[10px] text-slate-600">
+              {{#each this.Latest_PF_Deductions}}
+              <tr class="border-b border-gray-100">
+            <td class="px-3 py-2 font-mono">{{ this.month_year }}</td>
+            <td class="px-3 py-2">{{ this.employee_share }}</td>
+            <td class="px-3 py-2">{{ this.employer_share }}</td>
+            <td class="px-3 py-2">{{ this.pension_share }}</td>
+            <td class="px-3 py-2">{{ this.description }}</td>
+            <td class="px-3 py-2 text-right">
+              <div class="status-pill-sm pill-{{#if (eq this.status 'Credited')}}green{{else}}red{{/if}}">{{ this.status }}</div>
+            </td>
+              </tr>
+              {{/each}}
+              </tbody>
+            </table>
+            </div>
+              </div>
+
+              <div
+            class="mt-6 bg-blue-50/50 border border-blue-100 rounded p-3"
+              >
+            <p class="text-[11px] text-slate-700 leading-relaxed">
+            <span class="font-bold text-slate-900">Remark:</span> {{ this.Proof_Remark }}
+            </p>
+              </div>
+            </div>
+            </div>
+          {{/if}}
+
+          {{/each}}
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 3 of 8</p>
+      </footer>
+    </div>
+
+
+    <!-- PAGE 4: Court Records Check -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">
+            {{ candidateOverview.fullName }}
+          </h1>
+          <p class="text-xs text-slate-500 mt-0.5">{{ header.candidateId }}</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow">
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 h-full service-line-employment"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-6">
+        Court Records Check
+          </h1>
+          <div class="mb-8 border border-slate-200 rounded-lg overflow-hidden">
+        <div
+          class="bg-slate-50 px-5 py-3 border-b border-slate-200 flex items-center gap-2"
+        >
+          <div class="w-1 h-4 bg-green-500 rounded-full"></div>
+          <h2 class="text-sm font-bold text-slate-700">Check Details</h2>
+        </div>
+        <div class="p-0 overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+          <tr class="bg-white border-b border-slate-100">
+            <th
+              class="pl-5 py-3 text-[10px] font-bold text-slate-500 uppercase w-3/12"
+            >
+              Job Name
+            </th>
+            <th
+              class="py-3 text-[10px] font-bold text-slate-500 uppercase w-2/12"
+            >
+              Status
+            </th>
+            <th
+              class="py-3 text-[10px] font-bold text-slate-500 uppercase w-3/12"
+            >
+              Message
+            </th>
+            <th
+              class="py-3 text-[10px] font-bold text-slate-500 uppercase w-2/12"
+            >
+              Verify ID
+            </th>
+            <th
+              class="py-3 text-[10px] font-bold text-slate-500 uppercase w-2/12"
+            >
+              Initiated At
+            </th>
+          </tr>
+            </thead>
+            <tbody class="text-xs text-slate-700 bg-white">
+          <tr class="hover:bg-slate-50 transition-colors">
+            <td class="pl-5 py-4 font-mono text-[11px] text-slate-600">
+              {{ validations.courtRecords.jobName }}
+            </td>
+            <td class="py-4">
+              <div class="status-pill {% if validations.courtRecords.status == 'Green' %}pill-green{% elif validations.courtRecords.status == 'Red' %}pill-red{% else %}pill-gray{% endif %} w-24 h-6 text-[10px]">
+            {{ validations.courtRecords.status }}
+              </div>
+            </td>
+            <td class="py-4 text-slate-700">{{ validations.courtRecords.statusMsg }}</td>
+            <td class="py-4 font-mono text-[11px] text-slate-600">{{ validations.courtRecords.verifyId }}</td>
+            <td class="py-4 font-mono text-[11px] text-slate-600">{{ validations.courtRecords.initiatedAt }}</td>
+          </tr>
+            </tbody>
+          </table>
+        </div>
+          </div>
+        </div>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 4 of 8</p>
+      </footer>
+    </div>
+
+
+    <!-- PAGE 6: Address & Education Verification -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">
+            {{ candidateOverview.fullName }}
+          </h1>
+          <p class="text-xs text-slate-500 mt-0.5">{{ header.candidateId }}</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow space-y-6">
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 service-line-address"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-2">
+        Address Verification Details
+          </h1>
+          <div class="flex items-center gap-2 mb-6">
+        <span class="text-xs font-bold text-slate-700"
+          >Overall Status:</span
+        >
+        <div class="status-pill {% if validations.address.status == 'Green' %}pill-green{% elif validations.address.status == 'Red' %}pill-red{% else %}pill-amber{% endif %} w-24 h-6 text-[10px]">
+          {{ validations.address.status }}
+        </div>
+          </div>
+          <div class="border border-slate-200 rounded-lg overflow-hidden">
+        <div
+          class="bg-slate-50 px-5 py-3 border-b border-slate-200 flex items-center gap-2"
+        >
+          <div class="w-1 h-4 bg-green-500 rounded-full"></div>
+          <h2 class="text-sm font-bold text-slate-700">Address Checks</h2>
+        </div>
+        <div class="p-0 overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-white border-b border-slate-100">
+        <th
+          class="pl-5 py-3 text-[10px] font-bold text-slate-500 uppercase w-1/6"
+        >
+          Address Type
+        </th>
+        <th
+          class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+        >
+          Address
+        </th>
+        <th
+          class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+        >
+          Matched Address
+        </th>
+        <th
+          class="py-3 text-[10px] font-bold text-slate-500 uppercase w-[8%]"
+        >
+          Score
+        </th>
+        <th
+          class="py-3 text-[10px] font-bold text-slate-500 uppercase w-[12%]"
+        >
+          Date
+        </th>
+        <th
+          class="py-3 text-[10px] font-bold text-slate-500 uppercase w-[10%] text-right pr-5"
+        >
+          Status
+        </th>
+          </tr>
+        </thead>
+        <tbody class="text-[10px] text-slate-700 bg-white">
+          <tr class="border-b border-gray-50">
+        <td class="pl-5 py-4 font-medium text-slate-900">
+          Current
+        </td>
+        <td class="py-4 pr-2 leading-relaxed text-slate-600">
+          {{ validations.address.current.address }}
+        </td>
+        <td
+          class="py-4 pr-2 leading-relaxed uppercase text-slate-500 font-medium"
+        >
+          {{ validations.address.current.verificationSteps.[0].matchedAddress }}
+        </td>
+        <td class="py-4 font-mono">{{ validations.address.current.score }}</td>
+        <td class="py-4 font-mono">{{ validations.address.current.date }}</td>
+        <td class="py-4 text-right pr-5">
+          <div
+        class="status-pill {% if validations.address.current.status == 'Green' %}pill-green{% elif validations.address.current.status == 'Red' %}pill-red{% else %}pill-amber{% endif %} w-full h-6 text-[10px] mx-0 ml-auto"
+          >
+        {{ validations.address.current.status }}
+          </div>
+        </td>
+          </tr>
+          <tr class="border-b border-gray-50">
+        <td class="pl-5 py-4 font-medium text-slate-900">
+          Permanent
+        </td>
+        <td class="py-4 pr-2 leading-relaxed text-slate-600">
+          {{ validations.address.permanent.address }}
+        </td>
+        <td
+          class="py-4 pr-2 leading-relaxed uppercase text-slate-500 font-medium"
+        >
+          {{ validations.address.permanent.verificationSteps.[0].matchedAddress }}
+        </td>
+        <td class="py-4 font-mono">{{ validations.address.permanent.score }}</td>
+        <td class="py-4 font-mono">{{ validations.address.permanent.date }}</td>
+        <td class="py-4 text-right pr-5">
+          <div
+        class="status-pill {% if validations.address.permanent.status == 'Green' %}pill-green{% elif validations.address.permanent.status == 'Red' %}pill-red{% else %}pill-amber{% endif %} w-full h-6 text-[10px] mx-0 ml-auto"
+          >
+        {{ validations.address.permanent.status }}
+          </div>
+        </td>
+          </tr>
+        </tbody>
+          </table>
+        </div>
+          </div>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 service-line-education"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-6">
+        Education Verification Details
+          </h1>
+          <div class="space-y-4">
+        {{#each validations.education.verifications}}
+        <div
+          class="bg-slate-50 border border-slate-200 rounded-lg p-5 flex flex-col md:flex-row justify-between items-start gap-4"
+        >
+          <div class="space-y-2">
+        <div>
+          <h3 class="text-sm font-bold text-slate-900">
+        {{ this.institution }}
+          </h3>
+          <p class="text-xs font-semibold text-slate-700">
+        {{ this.degree }}
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-x-8 gap-y-1 text-[11px]">
+          <div>
+        <span class="text-slate-500">Year:</span>
+        <span class="font-mono text-slate-700">{{ this.year }}</span>
+          </div>
+          <div>
+        <span class="text-slate-500">Digilocker:</span>
+        <span class="font-medium text-slate-700">Digilocker</span>
+          </div>
+          <div class="col-span-2">
+        <span class="text-slate-500">Remarks:</span>
+        <span class="text-slate-700">{{ this.remarks }}</span>
+          </div>
+        </div>
+          </div>
+          <div
+        class="status-pill {{#if (eq this.status 'Green')}}pill-green{{else if (eq this.status 'Red')}}pill-red{{else}}pill-amber{{/if}} w-28 h-6 text-[10px] shrink-0 md:ml-auto"
+          >
+        {{ this.status }}
+          </div>
+        </div>
+        {{/each}}
+          </div>
+        </div>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 5 of 8</p>
+      </footer>
+    </div>
+
+    <!-- PAGE 7: DNH & Credit Check -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h1 class="text-lg font-bold text-slate-900">
+            {{ candidateOverview.fullName }}
+          </h1>
+          <p class="text-xs text-slate-500 mt-0.5">{{ header.candidateId }}</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow space-y-6">
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 service-line-dnh"
+        >
+          <div class="flex justify-between items-center mb-6">
+            <h1 class="text-xl font-bold text-slate-900">
+              Do Not Hire (DNH) Check Details
+            </h1>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-slate-700"
+                >Overall Status:</span
+              >
+              <div class="status-pill pill-green w-24 h-6 text-[10px] mx-0">
+                {{ validations.dnh.status }}
+              </div>
+            </div>
+          </div>
+          <div class="grid gap-6">
+            <div class="border border-slate-200 rounded-lg overflow-hidden">
+              <div class="bg-slate-50 px-5 py-2 border-b border-slate-200">
+                <h2 class="text-sm font-bold text-slate-700">
+                  Employment Check Results
+                </h2>
+              </div>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-white border-b border-slate-100">
+                    <th
+                      class="pl-5 py-2 text-[10px] font-bold text-slate-500 uppercase w-3/4"
+                    >
+                      Institution
+                    </th>
+                    <th
+                      class="py-2 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+                    >
+                      Status
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="text-[10px] text-slate-700 bg-white">
+                  {{#each validations.dnh.employmentChecked}}
+                  <tr class="border-b border-gray-50">
+                    <td class="pl-5 py-3 font-medium">{{ this.company }}</td>
+                    <td class="py-3">
+                      <div
+                        class="status-pill {{#if (eq this.status 'Clear')}}pill-green{{else if (eq this.status 'No Match')}}pill-green{{else}}pill-red{{/if}} w-24 h-6 text-[10px] mx-0"
+                      >
+                        {{ this.status }}
+                      </div>
+                    </td>
+                  </tr>
+                  {{/each}}
+                </tbody>
+              </table>
+            </div>
+            <div class="border border-slate-200 rounded-lg overflow-hidden">
+              <div class="bg-slate-50 px-5 py-2 border-b border-slate-200">
+                <h2 class="text-sm font-bold text-slate-700">
+                  Education Institution Check Results
+                </h2>
+              </div>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-white border-b border-slate-100">
+                    <th
+                      class="pl-5 py-2 text-[10px] font-bold text-slate-500 uppercase w-3/4"
+                    >
+                      Institution
+                    </th>
+                    <th
+                      class="py-2 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+                    >
+                      Status
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="text-[10px] text-slate-700 bg-white">
+                  {{#each validations.dnh.educationChecked}}
+                  <tr class="border-b border-gray-50">
+                    <td class="pl-5 py-3 font-medium">{{ this.institution }}</td>
+                    <td class="py-3">
+                      <div
+                        class="status-pill {{#if (eq this.status 'Clear')}}pill-green{{else if (eq this.status 'No Match')}}pill-green{{else}}pill-red{{/if}} w-24 h-6 text-[10px] mx-0"
+                      >
+                        {{ this.status }}
+                      </div>
+                    </td>
+                  </tr>
+                  {{/each}}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 service-line-credit"
+        >
+            <h1 class="text-xl font-bold text-slate-900 mb-6">
+            Credit Bureau Check Details
+            </h1>
+            <div class="border border-slate-200 rounded-lg overflow-hidden mb-8">
+            <table class="w-full text-left border-collapse">
+              <tbody class="text-[11px] text-slate-700 bg-white">
+              <tr class="border-b border-gray-100">
+                <td class="pl-5 py-3 font-bold bg-slate-50 w-1/3">
+                Bureau Score
+                </td>
+                <td
+                class="pl-5 py-3 font-mono font-bold text-slate-900 text-base"
+                >
+                {{ validations.cibil.score }}
+                </td>
+              </tr>
+              <tr class="border-b border-gray-100">
+                <td class="pl-5 py-3 font-bold bg-slate-50">Bureau Rating</td>
+                <td class="pl-5 py-3 {% if validations.cibil.rating == 'Very Good' %}text-green-600{% else %}text-slate-600{% endif %} font-bold">{{ validations.cibil.rating }}</td>
+              </tr>
+              <tr class="border-b border-gray-100">
+                <td class="pl-5 py-3 font-bold bg-slate-50">Score Date</td>
+                <td class="pl-5 py-3 font-mono">{{ validations.cibil.date }}</td>
+              </tr>
+              
+              </tbody>
+            </table>
+            </div>
+            <div class="mt-4 px-2">
+            <h3 class="text-xs font-bold text-slate-700 mb-4">
+              Credit Score Analysis
+            </h3>
+            <div class="relative h-6 mb-1 w-full">
+              <div
+                class="absolute flex flex-col items-center"
+                style="left: {{ validations.cibil.percentage }}%; transform: translateX(-50%);"
+              >
+                <div
+                  class="bg-slate-800 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm mb-1"
+                >
+                  {{ validations.cibil.score }}
+                </div>
+                <div
+                  class="w-0 h-0 border-l-[6px] border-l-transparent border-r-[6px] border-r-transparent border-t-[6px] border-t-slate-800"
+                ></div>
+              </div>
+            </div>
+            <div class="w-full h-3 rounded-full flex overflow-hidden mb-2">
+              <div class="h-full bg-red-400" style="flex-basis: 41.67%"></div>
+              <div class="h-full bg-orange-400" style="flex-basis: 16.67%"></div>
+              <div class="h-full bg-yellow-400" style="flex-basis: 8.33%"></div>
+              <div class="h-full bg-lime-400" style="flex-basis: 8.33%"></div>
+              <div class="h-full bg-green-500 flex-grow"></div>
+            </div>
+            <div
+              class="flex justify-between text-[9px] text-slate-400 font-medium"
+            >
+              <div class="text-center" style="width: 41.67%">
+              Poor<br /><span class="text-[8px] opacity-75">&lt;550</span>
+              </div>
+              <div class="text-center" style="width: 16.67%">
+              Fair<br /><span class="text-[8px] opacity-75">550-649</span>
+              </div>
+              <div class="text-center" style="width: 8.33%">
+              Good<br /><span class="text-[8px] opacity-75">650-699</span>
+              </div>
+              <div class="text-center" style="width: 8.33%">
+              Very Good<br /><span class="text-[8px] opacity-75"
+                >700-749</span
+              >
+              </div>
+              <div class="text-center flex-grow">
+              Excellent<br /><span class="text-[8px] opacity-75">750+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 service-line-dnh"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-6">References</h1>
+          <div class="border border-slate-200 rounded-lg overflow-hidden">
+            <div
+              class="bg-slate-50 px-5 py-3 border-b border-slate-200 flex items-center gap-2"
+            >
+              <h2 class="text-sm font-bold text-slate-700">
+                Provided References
+              </h2>
+            </div>
+            <div class="p-0 overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-white border-b border-slate-100">
+                    <th
+                      class="pl-5 py-3 text-[10px] font-bold text-slate-500 uppercase w-1/5"
+                    >
+                      Name
+                    </th>
+                    <th
+                      class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/5"
+                    >
+                      Designation
+                    </th>
+                    <th
+                      class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/5"
+                    >
+                      Company
+                    </th>
+                    <th
+                      class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/4"
+                    >
+                      Contact
+                    </th>
+                    <th
+                      class="py-3 text-[10px] font-bold text-slate-500 uppercase w-1/6"
+                    >
+                      Relationship
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="text-[10px] text-slate-700 bg-white">
+                  {{#each references}}
+                  <tr class="hover:bg-slate-50 transition-colors">
+                    <td class="pl-5 py-4 font-medium text-slate-900">
+                      {{ this.name }}
+                    </td>
+                    <td class="py-4 text-slate-600">{{ this.designation }}</td>
+                    <td class="py-4 text-slate-600">{{ this.company }}</td>
+                    <td class="py-4 font-mono text-slate-600">
+                      {{ this.phone }}<br />
+                      {{ this.email }}
+                    </td>
+                    <td class="py-4 text-slate-600">{{ this.relationship }}</td>
+                  </tr>
+                  {{/each}}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-lg shadow-sm border border-gray-200 p-6"
+          style="border-left: 6px solid #f97316"
+        >
+          <h1 class="text-xl font-bold text-slate-900 mb-4 text-orange-500">
+            Risk Assessment
+          </h1>
+          <div class="flex gap-8 mb-4 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-slate-700">Risk Level:</span
+              ><span class="font-bold {{#if (eq aiSummary.riskAssessment.level 'High')}}text-red-600{{else if (eq aiSummary.riskAssessment.level 'Medium')}}text-orange-600{{else}}text-green-600{{/if}}">{{ aiSummary.riskAssessment.level }}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-slate-700">Confidence:</span
+              ><span class="font-bold text-slate-900">{{ aiSummary.riskAssessment.confidence }}</span>
+            </div>
+          </div>
+          <div class="bg-orange-50 rounded-md p-4 border border-orange-100">
+            <h3 class="text-xs font-bold text-slate-800 mb-2">Analysis:</h3>
+            <p class="text-[11px] text-slate-700 leading-relaxed text-justify">
+              {{ aiSummary.riskAssessment.justification }}
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5 service-line-address"
+          >
+            <h2 class="text-base font-bold text-green-600 mb-3">Strengths</h2>
+            <ul class="space-y-2">
+              {{#each aiSummary.strengths}}
+              <li class="flex items-start gap-2 text-[11px] text-slate-700">
+                <i class="fa-solid fa-check text-green-500 mt-0.5"></i
+                ><span>{{ this }}</span>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+          <div
+            class="bg-white rounded-lg shadow-sm border border-gray-200 p-5 service-line-education"
+          >
+            <h2 class="text-base font-bold text-red-600 mb-3">Concerns</h2>
+            <ul class="space-y-2">
+              {{#each aiSummary.concerns}}
+              <li class="flex items-start gap-2 text-[11px] text-slate-700">
+                <i
+                  class="fa-solid fa-circle-exclamation text-red-500 mt-0.5"
+                ></i
+                ><span>{{ this }}</span>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="bg-slate-50 rounded-lg shadow-sm border border-slate-300 p-6"
+          style="border-left: 6px solid #1e293b"
+        >
+          <h1 class="text-lg font-bold text-slate-900 mb-4">Review</h1>
+          <div class="space-y-4">
+            <div>
+              <h3
+                class="text-xs font-bold text-slate-800 mb-2 uppercase tracking-wider"
+              >
+                Immediate Actions
+              </h3>
+              <ul class="space-y-2">
+                {{#each aiSummary.hrRecommendations.immediateActions}}
+                <li class="flex items-start gap-2 text-[11px] text-slate-700">
+                  <span class="text-amber-500 font-bold">!</span
+                  ><span>{{this}}</span>
+                </li>
+                {{/each}}
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200">
+              <h3
+                class="text-xs font-bold text-slate-800 mb-2 uppercase tracking-wider"
+              >
+                Additional Checks
+              </h3>
+              <ul class="space-y-2">
+                {{#each aiSummary.hrRecommendations.additionalVerification}}
+                <li class="flex items-start gap-2 text-[11px] text-slate-700">
+                  <span class="text-blue-400 font-bold">•</span
+                  ><span>{{this}}</span>
+                </li>
+                {{/each}}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 6 of 8</p>
+      </footer>
+    </div>
+
+    <!-- PAGE 8: Report Guide & Instructions -->
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 flex justify-between items-start">
+        <div>
+          <h2 class="text-sm font-bold text-slate-900">Report Guide</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Definitions & Legend</p>
+        </div>
+        <div
+          class="bg-gray-100 px-3 py-1 rounded text-xs font-bold text-slate-600 border border-gray-200"
+        >
+          TrueProfile RV™
+        </div>
+      </header>
+      <main class="px-8 py-2 flex-grow space-y-8">
+        <div class="bg-slate-50 rounded-lg border border-slate-200 p-6">
+          <h1 class="text-lg font-bold text-slate-900 mb-2">
+            How to Read This Report
+          </h1>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            This verification report uses a standardized color-coded system to
+            indicate the status of individual checks and the overall validation
+            result. Please refer to the legends below to interpret the findings
+            accurately.
+          </p>
+        </div>
+        <div>
+          <h2
+            class="text-sm font-bold text-slate-900 mb-4 border-b border-gray-100 pb-2"
+          >
+            Status Indicators
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div
+              class="flex items-start gap-4 p-4 rounded-lg border border-gray-100 hover:shadow-sm transition-shadow"
+            >
+              <div class="status-pill pill-green w-24 h-6 text-[10px] shrink-0">
+                Green
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900">Verified / Clear</p>
+                <p class="text-[10px] text-slate-500 mt-1">
+                  The information provided has been verified against
+                  authoritative sources with no discrepancies found.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 p-4 rounded-lg border border-gray-100 hover:shadow-sm transition-shadow"
+            >
+              <div class="status-pill pill-amber w-24 h-6 text-[10px] shrink-0">
+                Amber
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900">
+                  Discrepancy / Review
+                </p>
+                <p class="text-[10px] text-slate-500 mt-1">
+                  Minor data mismatch found (e.g., spelling error, date
+                  mismatch) or data insufficient for full verification.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 p-4 rounded-lg border border-gray-100 hover:shadow-sm transition-shadow"
+            >
+              <div class="status-pill pill-red w-24 h-6 text-[10px] shrink-0">
+                Red
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900">
+                  Negative / Critical
+                </p>
+                <p class="text-[10px] text-slate-500 mt-1">
+                  Major discrepancy, falsified document, or negative record
+                  found (e.g., criminal record, fake degree).
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 p-4 rounded-lg border border-gray-100 hover:shadow-sm transition-shadow"
+            >
+              <div class="status-pill pill-gray w-24 h-6 text-[10px] shrink-0">
+                Pending
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900">
+                  In Progress / Unable to Verify
+                </p>
+                <p class="text-[10px] text-slate-500 mt-1">
+                  The check is currently ongoing or could not be completed due
+                  to external factors.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2
+            class="text-sm font-bold text-slate-900 mb-4 border-b border-gray-100 pb-2"
+          >
+            Service Categories (Left Border)
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="bg-white border border-gray-200 rounded-lg p-4 pl-5 relative overflow-hidden service-line-id"
+            >
+              <h3 class="text-xs font-bold text-indigo-700 mb-1">
+                Identity Services
+              </h3>
+              <p class="text-[10px] text-slate-500">
+                Purple borders indicate Identity checks such as Aadhaar, PAN,
+                Driving License, or Passport verifications.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-gray-200 rounded-lg p-4 pl-5 relative overflow-hidden service-line-employment"
+            >
+              <h3 class="text-xs font-bold text-green-600 mb-1">
+                Positive / Verified
+              </h3>
+              <p class="text-[10px] text-slate-500">
+                Green borders indicate that the specific section (Employment,
+                Address, Credit) has passed verification successfully.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-gray-200 rounded-lg p-4 pl-5 relative overflow-hidden service-line-education"
+            >
+              <h3 class="text-xs font-bold text-red-600 mb-1">
+                Alert / Critical
+              </h3>
+              <p class="text-[10px] text-slate-500">
+                Red borders highlight sections containing critical
+                discrepancies, negative findings, or high-risk assessments.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-auto pt-8">
+          <div
+            class="text-[9px] text-slate-400 text-justify leading-relaxed border-t border-gray-100 pt-4"
+          >
+            <p class="font-bold mb-1">Disclaimer & Confidentiality:</p>
+            <p>
+              This report is generated electronically by TrueProfile RV™ based
+              on the data provided by the candidate and third-party verification
+              sources. While every effort is made to ensure the accuracy of the
+              information, TrueProfile RV™ cannot guarantee the completeness or
+              timeliness of records held by external databases (e.g., Courts,
+              Universities, Credit Bureaus). This report is strictly
+              confidential and intended solely for the use of the requesting
+              organization for employment screening purposes. It may contain
+              sensitive personal data; unauthorized distribution or disclosure
+              is prohibited. Decisions made based on this report are the sole
+              responsibility of the requesting organization.
+            </p>
+          </div>
+        </div>
+      </main>
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page 7 of {{ totalPages }}</p>
+      </footer>
+    </div>
+
+    <!-- DOCUMENT ATTACHMENTS: Individual Document Pages -->
+    {{#each documents}}
+    <div class="report-container shadow-2xl">
+      <header class="px-8 py-6 border-b border-gray-100 relative">
+        <div class="flex flex-row justify-between items-center gap-6">
+          <div class="flex items-start gap-4">
+            <div
+              class="w-14 h-14 bg-blue-600 rounded-full flex items-center justify-center shrink-0 shadow-sm"
+            >
+              <svg
+                class="w-8 h-8 text-white opacity-90"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                ></path>
+              </svg>
+            </div>
+            <div>
+              <h1
+                class="text-2xl font-bold text-slate-800 tracking-tight leading-tight"
+              >
+                <span class="text-blue-600">DOCUMENT ATTACHMENT</span>
+              </h1>
+              <p class="text-slate-500 text-xs mt-1 font-medium">
+                {{ this.name }} • {{ this.type }}
+              </p>
+            </div>
+          </div>
+          <div class="text-right space-y-1">
+            <p class="text-[10px] font-bold text-slate-700">
+              Document Type:
+              <span class="font-normal text-slate-600">{{ this.type }}</span>
+            </p>
+            <p class="text-[10px] font-bold text-slate-700">
+              Status:
+              <span class="font-normal text-slate-600">{{ this.status }}</span>
+            </p>
+            <div
+              class="mt-1 inline-block bg-blue-100 px-2 py-0.5 rounded text-[10px] font-bold text-blue-600 border border-blue-200"
+            >
+              Attachment {{ add @index 1 }} of {{ ../totalDocuments }}
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="px-8 py-6 flex-grow">
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 h-full">
+          <div class="mb-6">
+            <h2 class="text-lg font-bold text-slate-900 mb-2">{{ this.name }}</h2>
+            <div class="flex items-center gap-4 text-xs text-slate-500">
+              <span>Type: {{ this.type }}</span>
+              {{#if this.fileSize}}
+              <span>Size: {{ this.fileSize }}</span>
+              {{/if}}
+              {{#if this.uploadedAt}}
+              <span>Uploaded: {{ this.uploadedAt }}</span>
+              {{/if}}
+            </div>
+          </div>
+
+          <!-- Document Content Display -->
+          <div class="border border-gray-200 rounded-lg overflow-hidden bg-gray-50">
+            {{#if this.filePath}}
+              <!-- Try to display as image if it's an image file -->
+              {{#if (or (includes this.mimeType 'image/') (includes this.name '.jpg') (includes this.name '.jpeg') (includes this.name '.png') (includes this.name '.gif') (includes this.filePath '.jpg') (includes this.filePath '.jpeg') (includes this.filePath '.png') (includes this.filePath '.gif'))}}
+                <div class="p-4">
+                  <img src="{{ this.filePath }}" alt="{{ this.name }}" class="max-w-full h-auto rounded border border-gray-200" style="max-height: 600px;" />
+                </div>
+              {{else}}
+                <!-- For non-image documents, show file info -->
+                <div class="p-8 text-center">
+                  <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                  </div>
+                  <h3 class="text-sm font-medium text-gray-900 mb-1">{{ this.name }}</h3>
+                  <p class="text-xs text-gray-500">{{ this.type }} Document</p>
+                  <p class="text-xs text-gray-400 mt-2">Document available for review</p>
+                </div>
+              {{/if}}
+            {{else}}
+              <!-- No file path available -->
+              <div class="p-8 text-center">
+                <div class="w-16 h-16 bg-gray-200 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <svg class="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-sm font-medium text-gray-900 mb-1">{{ this.name }}</h3>
+                <p class="text-xs text-gray-500">{{ this.type }} Document</p>
+                <p class="text-xs text-gray-400 mt-2">File not available for display</p>
+              </div>
+            {{/if}}
+          </div>
+
+          {{#if this.description}}
+          <div class="mt-4 p-3 bg-blue-50 border border-blue-200 rounded">
+            <p class="text-xs text-blue-800">{{ this.description }}</p>
+          </div>
+          {{/if}}
+        </div>
+      </main>
+
+      <footer
+        class="px-8 py-6 border-t border-gray-100 flex flex-row justify-between items-center text-[10px] text-slate-500 mt-auto"
+      >
+        <p>Private & Confidential</p>
+        <p>Page {{ add 8 @index }} of {{ totalPages }}</p>
+      </footer>
+    </div>
+    {{/each}}
+
+  </body>
+</html>

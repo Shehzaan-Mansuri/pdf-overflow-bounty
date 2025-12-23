@@ -1,0 +1,3070 @@
+{
+  "header": {
+    "reportId": "TP-RV/2025/12/3710",
+    "validationDate": "23 Dec 2025",
+    "candidateId": "TP-CAN/4050/2025"
+  },
+  "overallStatus": {
+    "status": "Red",
+    "tpScore": 18
+  },
+  "keyFlags": [
+    "Employment Discrepancy",
+    "UAN Mismatch",
+    "KYC Verified",
+    "Address Verified",
+    "High CIBIL Score"
+  ],
+  "auditTrail": {
+    "engine": "TP-RV v2.8",
+    "mode": "Auto",
+    "timestamp": "23/12/2025, 1:46:17 pm",
+    "generatedBy": {
+      "system": "TrueProfile RV™",
+      "company": "Liilmmra Healthcare Pvt. Ltd."
+    }
+  },
+  "attachedDocuments": ["Resume.pdf"],
+  "summary": "Critical Red flags: Resume claims current employment at Eximius Management, contradicted by UAN records showing employment ended in March 2025. Amber flags: Employment at Oxstren Wearable Technologies and Optimumvalue Solutions not found in UAN records. KYC documents (Aadhaar, Driving License, PAN) are verified, and address verification is complete at the provided location. CIBIL score is excellent at 851, and DNH check is clear. Overall, discrepancies in employment history raise concerns about candidate's honesty and accuracy, impacting employability.",
+  "aiSummary": {
+    "success": true,
+    "summary": "Critical Red flags: Resume claims current employment at Eximius Management, contradicted by UAN records showing employment ended in March 2025. Amber flags: Employment at Oxstren Wearable Technologies and Optimumvalue Solutions not found in UAN records. KYC documents (Aadhaar, Driving License, PAN) are verified, and address verification is complete at the provided location. CIBIL score is excellent at 851, and DNH check is clear. Overall, discrepancies in employment history raise concerns about candidate's honesty and accuracy, impacting employability.",
+    "hrRecommendations": {
+      "overallDecision": "Review",
+      "immediateActions": [
+        "Contact Eximius Management to verify employment status and reason for discrepancy.",
+        "Request pay stubs or other official documentation from Oxstren Wearable Technologies and Optimumvalue Solutions to validate employment claims."
+      ],
+      "additionalVerification": [
+        "Conduct a more in-depth employment history verification through a third-party service.",
+        "Consider a behavioral interview to assess the candidate's integrity and transparency."
+      ],
+      "hrNotes": "The candidate's high CIBIL score and verified KYC documents are positive indicators. However, the employment discrepancies must be thoroughly investigated before making a final hiring decision. Document all verification efforts and findings.",
+      "suitabilityScore": "5"
+    },
+    "riskAssessment": {
+      "level": "Medium",
+      "justification": "The discrepancy between the resume and UAN records regarding current employment at Eximius Management is a significant concern. While KYC and address are verified, the employment history issues raise questions about the candidate's honesty and reliability. The missing UAN records for other employers also contribute to the medium risk assessment.",
+      "confidence": "High"
+    },
+    "strengths": [
+      "Verified KYC Documents",
+      "High CIBIL Score",
+      "Clear DNH Check"
+    ],
+    "concerns": [
+      "Resume Employment Discrepancy",
+      "Missing UAN Records",
+      "Potential Resume Inflation"
+    ],
+    "keyFlags": [
+      "Employment Discrepancy",
+      "UAN Mismatch",
+      "KYC Verified",
+      "Address Verified",
+      "High CIBIL Score"
+    ],
+    "generatedAt": "2025-12-23T08:16:17.651Z",
+    "aiModel": "gemini-2.0-flash-exp"
+  },
+  "validationSummary": [
+    {
+      "serviceName": "ID Check",
+      "status": "Green",
+      "remarks": "ID verification completed successfully",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Employment",
+      "status": "Red",
+      "remarks": "Overall Status: Red. Eximius Management: Resume claims CURRENT employment, but passbook data shows employment ended in March 2025. Oxstren Wearable Technologies: Employment not found in UAN records. Optimumvalue Solutions: Employment not found in UAN records.",
+      "verificationDate": "2025-12-23T08:16:12.061Z"
+    },
+    {
+      "serviceName": "Education",
+      "status": "Pending",
+      "remarks": "Education verification in progress",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Address",
+      "status": "Green",
+      "remarks": "Address verification completed successfully",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "DNH",
+      "status": "Green",
+      "remarks": "✓ No matches found in Do Not Hire list",
+      "verificationDate": "2025-12-23T08:16:12.413Z"
+    },
+    {
+      "serviceName": "Credit Bureau Check",
+      "status": "Green",
+      "remarks": "CIBIL Score: 851",
+      "verificationDate": "2025-12-23T08:16:12.415Z"
+    },
+    {
+      "serviceName": "World Check",
+      "status": "Pending",
+      "remarks": "World Check service not available",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Email",
+      "status": "Pending",
+      "remarks": "Email service not available",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Mobile Number",
+      "status": "Pending",
+      "remarks": "Mobile Number service not available",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Social Media",
+      "status": "Pending",
+      "remarks": "Social Media service not available",
+      "verificationDate": "2025-12-23T08:16:17.672Z"
+    },
+    {
+      "serviceName": "Salary Check",
+      "status": "Pending",
+      "remarks": "Salary details not found",
+      "verificationDate": "2025-12-23T08:16:12.415Z"
+    },
+    {
+      "serviceName": "Court Record Check Service",
+      "status": "pending",
+      "remarks": "Case Inserted Successfully",
+      "verificationDate": "2025-12-23T08:16:12.403Z"
+    }
+  ],
+  "validations": {
+    "employment": {
+      "success": true,
+      "resumeName": "Unknown",
+      "verifiedAt": "2025-12-23T08:16:12.061Z",
+      "comparisons": [
+        {
+          "Status": "Red",
+          "Company": "Eximius Management",
+          "Remarks": "CRITICAL: Resume claims CURRENT employment at Eximius Management (01-11-24 - Present), UAN records confirm employment from 2024-11-22, but passbook database shows ZERO contributions in last 3 months (23/09/2025 to 23/12/2025). Employment has ENDED despite resume claims.",
+          "UAN_Claim": "2024-11-22 - 2025-03-31",
+          "Proof_Remark": "Passbook records confirm employment at M/S.EXIMUS MANAGEMENT PVT.LTD. with 4 months of PF contributions from December 2024 to March 2025, total employee contributions: ₹7,200, total employer contributions: ₹2,200, indicating consistent employment during this period. However, no contributions are recorded after March 2025.",
+          "Resume_Claim": "01-11-24 - Present",
+          "PF_Deductions": [
+            {
+              "status": "Credited",
+              "month_year": "2025-03",
+              "description": "Cont. For Due-Month 042025",
+              "pension_share": "1,250",
+              "employee_share": "1,800",
+              "employer_share": "550"
+            },
+            {
+              "status": "Credited",
+              "month_year": "2025-02",
+              "description": "Cont. For Due-Month 032025",
+              "pension_share": "1,250",
+              "employee_share": "1,800",
+              "employer_share": "550"
+            },
+            {
+              "status": "Credited",
+              "month_year": "2025-01",
+              "description": "Cont. For Due-Month 022025",
+              "pension_share": "1,250",
+              "employee_share": "1,800",
+              "employer_share": "550"
+            },
+            {
+              "status": "Credited",
+              "month_year": "2024-12",
+              "description": "Cont. For Due-Month 012025",
+              "pension_share": "1,250",
+              "employee_share": "1,800",
+              "employer_share": "550"
+            }
+          ],
+          "Latest_PF_Deductions": [
+            {
+              "status": "Not Credited",
+              "month_year": "2025-12",
+              "description": "No Contribution",
+              "pension_share": "0",
+              "employee_share": "0",
+              "employer_share": "0"
+            },
+            {
+              "status": "Not Credited",
+              "month_year": "2025-11",
+              "description": "No Contribution",
+              "pension_share": "0",
+              "employee_share": "0",
+              "employer_share": "0"
+            },
+            {
+              "status": "Not Credited",
+              "month_year": "2025-10",
+              "description": "No Contribution",
+              "pension_share": "0",
+              "employee_share": "0",
+              "employer_share": "0"
+            }
+          ],
+          "Establishment_Details": {
+            "member_id": "THVSH02213450000019525",
+            "service_period": "12 Months",
+            "organization_type": "NON_EXEMPTED",
+            "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+          }
+        },
+        {
+          "Status": "Amber",
+          "Company": "Oxstren Wearable Technologies",
+          "Remarks": "Employment not found in UAN records",
+          "UAN_Claim": "N/A",
+          "Proof_Remark": "",
+          "Resume_Claim": "01-04-23 - 01-05-24",
+          "PF_Deductions": [],
+          "Latest_PF_Deductions": [],
+          "Establishment_Details": {
+            "member_id": null,
+            "service_period": null,
+            "organization_type": null,
+            "establishment_name": null
+          }
+        },
+        {
+          "Status": "Amber",
+          "Company": "Optimumvalue Solutions",
+          "Remarks": "Employment not found in UAN records",
+          "UAN_Claim": "N/A",
+          "Proof_Remark": "",
+          "Resume_Claim": "01-03-22 - 01-03-23",
+          "PF_Deductions": [],
+          "Latest_PF_Deductions": [],
+          "Establishment_Details": {
+            "member_id": null,
+            "service_period": null,
+            "organization_type": null,
+            "establishment_name": null
+          }
+        }
+      ],
+      "finalRemark": "Overall Status: Red. Eximius Management: Resume claims CURRENT employment, but passbook data shows employment ended in March 2025. Oxstren Wearable Technologies: Employment not found in UAN records. Optimumvalue Solutions: Employment not found in UAN records.",
+      "totalClaims": 3,
+      "overallStatus": "Red",
+      "totalUANRecords": 1
+    },
+    "courtRecords": {
+      "status": "pending",
+      "jobName": "Liilmmra_Detailed_CRC_mafa:23-12-2025 13:45",
+      "verifyId": "694a4fccaf67be615de9d470",
+      "statusMsg": "Case Inserted Successfully",
+      "statusCode": 200,
+      "initiatedAt": "2025-12-23T08:16:12.403Z"
+    },
+    "address": {
+      "current": {
+        "status": "verified",
+        "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+        "pincode": "400083",
+        "isChanged": false,
+        "confidence": 100,
+        "finalMethod": "bureau_api",
+        "originalAddress": null,
+        "date_of_reporting": "2025-10-15",
+        "verificationSteps": [
+          {
+            "tier": 1,
+            "method": "bureau_api",
+            "status": "success",
+            "timestamp": "2025-12-23T08:16:02.305Z",
+            "confidence": 100,
+            "matchedAddress": "2ND FLOOR 3454/262 GROUP  NO 2 TAGORE NA GAR VIKHROLI EAST MUMBAI"
+          }
+        ]
+      },
+      "permanent": {
+        "status": "same_as_current",
+        "message": "Permanent address is same as current address",
+        "verificationMethod": "none"
+      },
+      "overallStatus": "Pending",
+      "referenceDocuments": {
+        "current": [],
+        "permanent": []
+      }
+    },
+    "cibil": {
+      "verifiedAt": "2025-12-23T08:16:12.415Z",
+      "creditScore": "851",
+      "rawScoreDetail": [
+        {
+          "name": "ERS4.0",
+          "type": "ERS",
+          "value": "851",
+          "version": "4.0",
+          "scoring_elements": [
+            {
+              "code": "702",
+              "type": "RES",
+              "description": "Total Credit Exposure"
+            },
+            {
+              "code": "703",
+              "type": "RES",
+              "description": "Total Utilization"
+            },
+            {
+              "code": "709",
+              "type": "RES",
+              "description": "Non Retail Trades"
+            }
+          ]
+        }
+      ]
+    },
+    "kyc": {
+      "status": "Green",
+      "documents": [
+        {
+          "type": "AADHAAR",
+          "number": "xxxxxxxx8361",
+          "status": "Verified",
+          "details": [
+            {
+              "title": "UID",
+              "value": "xxxxxxxx8361"
+            },
+            {
+              "title": "Full Name",
+              "value": "Shehzaan Abdul Bashir Mansuri"
+            },
+            {
+              "title": "Date of Birth",
+              "value": "11-04-2004"
+            },
+            {
+              "title": "Gender",
+              "value": "M"
+            },
+            {
+              "title": "Address",
+              "value": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083"
+            },
+            {
+              "title": "State",
+              "value": "Maharashtra"
+            }
+          ],
+          "extractedData": {
+            "email": null,
+            "phone": null,
+            "state": "Maharashtra",
+            "gender": "M",
+            "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+            "fullName": "Shehzaan Abdul Bashir Mansuri",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "mothersName": null,
+            "aadhaarNumber": "xxxxxxxx8361",
+            "documentVerified": true
+          }
+        },
+        {
+          "type": "PAN",
+          "number": "HLHPM7762N",
+          "status": "Verified",
+          "details": [
+            {
+              "title": "PAN Number",
+              "value": "HLHPM7762N"
+            },
+            {
+              "title": "Full Name",
+              "value": "SHEHZAAN ABDUL BASHIR MANSURI"
+            },
+            {
+              "title": "Date of Birth",
+              "value": "11-04-2004"
+            },
+            {
+              "title": "Gender",
+              "value": "MALE"
+            }
+          ],
+          "extractedData": {
+            "gender": "MALE",
+            "address": null,
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "panNumber": "HLHPM7762N",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "documentVerified": true
+          },
+          "crossVerified": {
+            "nameMatch": false,
+            "dobMatch": true,
+            "genderMatch": false,
+            "overallMatch": false,
+            "matchScore": 0.3333333333333333
+          }
+        },
+        {
+          "type": "DL",
+          "number": "MH03 20240028524 ",
+          "status": "Verified",
+          "details": [
+            {
+              "title": "License Number",
+              "value": "MH03 20240028524 "
+            },
+            {
+              "title": "Full Name",
+              "value": "SHEHZAAN ABDUL BASHIR MANSURI"
+            },
+            {
+              "title": "Date of Birth",
+              "value": "11-04-2004"
+            },
+            {
+              "title": "Gender",
+              "value": "Male "
+            },
+            {
+              "title": "Address",
+              "value": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+            },
+            {
+              "title": "Father's Name",
+              "value": "ABDUL BASHIR MANSURI"
+            },
+            {
+              "title": "Permanent Address",
+              "value": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+            },
+            {
+              "title": "Current Address",
+              "value": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+            },
+            {
+              "title": "Vehicle Classes",
+              "value": "LIGHT MOTOR VEHICLE, Motor Cycle with Gear(Non Transport)"
+            },
+            {
+              "title": "Issue Date",
+              "value": "03-09-2024"
+            },
+            {
+              "title": "Expiry Date",
+              "value": "10-04-2044"
+            }
+          ],
+          "extractedData": {
+            "gender": "Male ",
+            "address": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "authority": null,
+            "issueDate": "03-09-2024",
+            "bloodGroup": null,
+            "expiryDate": "10-04-2044",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": "ABDUL BASHIR MANSURI",
+            "licenseNumber": "MH03 20240028524 ",
+            "currentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "vehicleClasses": [
+              "LIGHT MOTOR VEHICLE",
+              "Motor Cycle with Gear(Non Transport)"
+            ],
+            "documentVerified": true,
+            "permanentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+          },
+          "crossVerified": {
+            "nameMatch": false,
+            "dobMatch": true,
+            "genderMatch": false,
+            "overallMatch": false,
+            "matchScore": 0.3333333333333333
+          }
+        }
+      ],
+      "fetchedDocuments": [
+        {
+          "uri": "in.gov.uidai-ADHAR-bc0e421ddfc92dd7cda7a5da6f144e22",
+          "name": "Aadhaar Card",
+          "type": "aadhaar",
+          "doc_type": "ADHAR",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "J/O7U3sflQVXh2UeL9F05Dx8DSdWJ7scUCPHmQ/EQPY=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "xSWjVt2j8l+j+biXGXsXzj+RVqMph90cfldfpRrP/WN4pcQUYR0SRoIIDQrPdlWoQjXLGXHkcG+808JOjqOyRcI0il2bJ5f3jTIQ7ulQhOJz9ORKT4EHyWKuKGnQ4aQFczIlv8tDLoYcrOdL9CNTi2WFSEHbC6gB73VfPs0XbDSTQ+KoQfEKy50n4BelHCG+MqJgk5Zu2geHQB/eKMospXE52DDNWwyyfnB2LRFcCKYWYLQmlRTy0j9BzXSrOsOduiu4lmTSHV/6eJgmvwV9hWyItv0QNQmKp3hrt48i/6CwgoCuF2pHW3KyLa8C3jqhxHpBe9IxFUVWGdPdXJNdUA=="
+                  },
+                  "CertificateData": {
+                    "KycRes": {
+                      "ts": "2025-09-25T15:47:36.911+05:30",
+                      "ret": "Y",
+                      "ttl": "2026-09-25T15:47:36",
+                      "txn": "UKC:582aca511bc99f79858ebdfb2ab7662920250925154647",
+                      "code": "b9b763cc860142a394a2d8e21d5d7e69",
+                      "UidData": {
+                        "Pht": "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",
+                        "Poa": {
+                          "co": "C/O: Abdul Bashir Mansuri",
+                          "pc": "400083",
+                          "po": "Tagore Nagar",
+                          "loc": "Vikhroli East",
+                          "vtc": "Mumbai",
+                          "dist": "Mumbai Suburban",
+                          "house": "2nd Floor, 3454/262",
+                          "state": "Maharashtra",
+                          "street": "Group No.2, Tagore Nagar",
+                          "country": "India",
+                          "subdist": "Kurla"
+                        },
+                        "Poi": {
+                          "dob": "11-04-2004",
+                          "name": "Shehzaan Abdul Bashir Mansuri",
+                          "gender": "M"
+                        },
+                        "tkn": "",
+                        "uid": "xxxxxxxx8361",
+                        "LData": {
+                          "co": "C/O: Abdul Bashir Mansuri",
+                          "pc": "400083",
+                          "loc": "Vikhroli East",
+                          "vtc": "Mumbai",
+                          "dist": "Mumbai Suburban",
+                          "lang": "23",
+                          "name": "Shehzaan Abdul Bashir Mansuri",
+                          "house": "2nd Floor, 3454/262",
+                          "state": "Maharashtra",
+                          "street": "Group No.2, Tagore Nagar",
+                          "country": " "
+                        }
+                      }
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "90a51158-b320-4c36-87bc-6b4931bafde9",
+              "timestamp": "2025-12-23T08:06:19.854Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 1451
+            },
+            "documentType": "aadhaar",
+            "extractedData": {
+              "email": null,
+              "phone": null,
+              "state": "Maharashtra",
+              "gender": "M",
+              "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+              "fullName": "Shehzaan Abdul Bashir Mansuri",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": null,
+              "mothersName": null,
+              "aadhaarNumber": "xxxxxxxx8361",
+              "documentVerified": true
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:19.873Z",
+          "extractedData": {
+            "email": null,
+            "phone": null,
+            "state": "Maharashtra",
+            "gender": "M",
+            "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+            "fullName": "Shehzaan Abdul Bashir Mansuri",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "mothersName": null,
+            "aadhaarNumber": "xxxxxxxx8361",
+            "documentVerified": true
+          }
+        },
+        {
+          "uri": "in.gov.transport-DRVLC-MH0320240028524",
+          "name": "Driving License",
+          "type": "driving_license",
+          "doc_type": "DRVLC",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "name": "Driving License",
+                  "type": "DRVLC",
+                  "number": "MH03 20240028524 ",
+                  "status": "Active",
+                  "IssuedBy": {
+                    "Organization": {
+                      "tin": "",
+                      "uid": "",
+                      "code": "",
+                      "name": "RTO,MUMBAI (EAST)",
+                      "type": "CG",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      }
+                    }
+                  },
+                  "IssuedTo": {
+                    "Person": {
+                      "age": "",
+                      "dob": "11-04-2004",
+                      "swd": "ABDUL BASHIR MANSURI",
+                      "uid": "",
+                      "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "Photo": {
+                        "": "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",
+                        "format": ""
+                      },
+                      "email": "",
+                      "phone": "",
+                      "title": "",
+                      "gender": "Male ",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "present",
+                        "house": "",
+                        "line1": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "Address2": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "permanent",
+                        "house": "",
+                        "line1": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "religion": "",
+                      "uidToken": "01002367TSc1vyMHWNmj5pfTTX7O3x1HjmDBFGbb7MDUzsU/a9Tfd5gE/35zOMWI0FlQv9Av",
+                      "dlNatName": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "aadhaarName": "",
+                      "swdIndicator": "G",
+                      "dlConcateName": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "maritalStatus": ""
+                    }
+                  },
+                  "issuedAt": "RTO,MUMBAI (EAST)",
+                  "language": "99",
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "S4HcdJMxTuK+ApbYJD/P/K/tN8Lhy7SWCnZJVKGvsIE=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "Q9fqld8BYkcFkQG0obQtCub/C8OCVYov6Wg+jNBVHDfOA6N6zKesOP5+Vwerx6MrvbS7K9fqz39MhzW0XEFhTy0Cqt3Tp/GvYfQZAXFR2mpjZ1XK6nRbTWVqb7HHvy7mmHx7TqLiwod4XbUoCvGiOvbw63EL0BTuLieoLWWi3NhnBC1bCT9Hiy6McmJ5I24TPP0H3oSWsWwNI3nTUKm0onCwcWmy3dR5bfZMKTNF8Cobc2bCCE5hERmfrTidvGK1dP+A9+eAX5Ls/bSWS2Myi3oIay903szIcL7cvKxnzubqyIxxtrUbrnVKR/D16KDkAamVF+9Efe6Z7dXcWJxTYA=="
+                  },
+                  "issueDate": "03-09-2024",
+                  "expiryDate": "10-04-2044",
+                  "prevNumber": "",
+                  "validFromDate": "03-09-2024",
+                  "CertificateData": {
+                    "DrivingLicense": {
+                      "Categories": {
+                        "Category": [
+                          {
+                            "code": "NT",
+                            "issueDate": "03-09-2024",
+                            "description": "LIGHT MOTOR VEHICLE",
+                            "endorseDate": "",
+                            "abbreviation": "LMV"
+                          },
+                          {
+                            "code": "NT",
+                            "issueDate": "03-09-2024",
+                            "description": "Motor Cycle with Gear(Non Transport)",
+                            "endorseDate": "",
+                            "abbreviation": "MCWG"
+                          }
+                        ]
+                      },
+                      "verifiedOn": "06-10-2025 02:42:58"
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "1de53d33-1390-47ea-9725-c13ec5aa8a22",
+              "timestamp": "2025-12-23T08:06:20.938Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 1045
+            },
+            "documentType": "driving_license",
+            "extractedData": {
+              "gender": "Male ",
+              "address": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+              "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+              "authority": null,
+              "issueDate": "03-09-2024",
+              "bloodGroup": null,
+              "expiryDate": "10-04-2044",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": "ABDUL BASHIR MANSURI",
+              "licenseNumber": "MH03 20240028524 ",
+              "currentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+              "vehicleClasses": [
+                "LIGHT MOTOR VEHICLE",
+                "Motor Cycle with Gear(Non Transport)"
+              ],
+              "documentVerified": true,
+              "permanentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:20.941Z",
+          "extractedData": {
+            "gender": "Male ",
+            "address": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "authority": null,
+            "issueDate": "03-09-2024",
+            "bloodGroup": null,
+            "expiryDate": "10-04-2044",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": "ABDUL BASHIR MANSURI",
+            "licenseNumber": "MH03 20240028524 ",
+            "currentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "vehicleClasses": [
+              "LIGHT MOTOR VEHICLE",
+              "Motor Cycle with Gear(Non Transport)"
+            ],
+            "documentVerified": true,
+            "permanentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+          }
+        },
+        {
+          "uri": "in.gov.pan-PANCR-HLHPM7762N",
+          "name": "PAN Verification Record",
+          "type": "pan",
+          "doc_type": "PANCR",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "name": "PAN Verification Record",
+                  "type": "PANCR",
+                  "QRMeta": "iVBORw0KGgoAAAANSUhEUgAAAIoAAACKAQMAAABPSUAnAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACpUlEQVRIic3VscpkPQgGYCGt4K0E0gq5dcFW8FaEtILrzuzyF1/y13vK55zMJCa+AfhXn8pEUJoKOI+X3ElQa08iMQs1eJCb9diYFOpk+abUBRXbVv4PDYaT1cOU8EWCZ5/BksVpCA+qtP+ev2v8QQC8yqZoLwrlT3l+UCTbjKqY6jm23AkHDnLjRD2LPiMvxD3OsYRFcch+EM2twnMtmJbEcidhpTEycrBGTbhTlyP37yUhT1R5EJptSMKgtWl8SnghB8SNbpSHRzjcqcpld12kjjF9fv9CS3NLFORqxReJc1dkDVxKGt/J/6S1BvNG9b0yVj0od2gasVYknJA7VX+cahHIwSIPmoS+Ir1MYuiBO/GaKb9LvDZi7Af1BIBEqDc5wb/z+kkEg5gq0dMY/EGQIOE7SbtBD8KduEvnPUk/2IdgyJ1myfDRzXzG8IoHDTmTzeQgI8vnAFzITQPHthzFaCJ3Akn1/g9nWUv8QVxnMXvVwtTSB8nkQOXTO7aRFO7EiCLjrH5F9c2EC/k6J9kJd9QKftChXuqx2Bq5v713IVo2z/KtfVomf6Z6I+pd6HBxCEDYD9K5PKFTe0W/rQcx7ZrB0Xvchfou+yfNbqwOq/Lhdr7bcaHTp7bTQKgbdR2CB8Uh3oIUq6N5PGjZyQ2eTKOT4XOYLiQzpKPIQrZtN7iT2hpaBjE2jI0P4nN04AE8Umv5g0bPk4d1LveC6FPoC+0VdULBMUHxk0MXouo8jnnOROpYflDqMewTTDXq+OfauVBRkilXlWl+m+9CADaqA7R763QjPqhyrcCyLk/O7/V7Iekrt6sjuYrOt/ku1Icj/UApCZ1KeNHohuqri+N08smLlqLB7vBbwwnuJCiq3pewlIO9qHoNPI1rTao95E7/5vMLMr3u8JIWm7MAAAAASUVORK5CYII=",
+                  "number": "HLHPM7762N",
+                  "status": "A",
+                  "IssuedBy": {
+                    "Organization": {
+                      "tin": "",
+                      "uid": "",
+                      "code": "",
+                      "name": "Income Tax Department",
+                      "type": "CG",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      }
+                    }
+                  },
+                  "IssuedTo": {
+                    "Person": {
+                      "dob": "11-04-2004",
+                      "swd": "",
+                      "uid": "582aca511bc99f79858ebdfb2ab76629",
+                      "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "Photo": {
+                        "format": ""
+                      },
+                      "email": "",
+                      "phone": "",
+                      "title": "",
+                      "gender": "MALE",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "permanent",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "religion": "",
+                      "swdIndicator": "",
+                      "maritalStatus": ""
+                    }
+                  },
+                  "issuedAt": "DigiLocker",
+                  "language": "99",
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "LEbpp6NYGsCDhAF/yShdZTNMOUVtni7DdCXMIYdLq/A=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "GlWNJ1hGXMYbVqnWjUaDIWbLFmYUHibZDjrvIN4ljoHIcoMyMrd0o2VvmNx7agpk1KCPB0uFIe1x0KkDpo/voZmLJw44IYqSMAZAWGHeupw44ystwk/siK0rap+FTkFaP/Vmy+/WN/dezi+vGcGCQoIpc95GbSe4Lh5/8L3kGEIQYjJUhslT9XmDiTe9jZ3bWJJBPZntG1iwLQPdgjFG2uO86/fiXat0ga60+BSApNghiiojp9o74StdYMPfkZzX9xwYK5bxO2MqDDNzDpeoUJ753p/dxbZGfCIAZ7jWZVdoF+woGToLVwCG+aQL016GP8Z+5kxAHxU2TycqMUPXlQ=="
+                  },
+                  "issueDate": "",
+                  "validFromDate": "",
+                  "CertificateData": {
+                    "PAN": {
+                      "num": "HLHPM7762N",
+                      "verifiedOn": "06-10-2025 04:51:01"
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "9ca90dcc-99c1-47c8-b164-16c4c1dbd493",
+              "timestamp": "2025-12-23T08:06:21.895Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 945
+            },
+            "documentType": "pan",
+            "extractedData": {
+              "gender": "MALE",
+              "address": null,
+              "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+              "panNumber": "HLHPM7762N",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": null,
+              "documentVerified": true
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:21.902Z",
+          "extractedData": {
+            "gender": "MALE",
+            "address": null,
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "panNumber": "HLHPM7762N",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "documentVerified": true
+          }
+        }
+      ],
+      "verifiedAt": "2025-12-23T08:16:17.680Z",
+      "message": "3 documents verified (Aadhaar primary)",
+      "primaryDocument": "AADHAAR"
+    },
+    "dnh": {
+      "status": "Green",
+      "flagged": false,
+      "message": "✓ No matches found in Do Not Hire list",
+      "verifiedAt": "2025-12-23T08:16:12.413Z",
+      "totalMatches": 0,
+      "educationChecked": 2,
+      "educationMatches": [],
+      "employmentChecked": 3,
+      "employmentMatches": [],
+      "employmentChecks": [
+        {
+          "company": "Eximius Management",
+          "status": "No Match",
+          "checkedAt": "2025-12-23T08:16:12.413Z"
+        },
+        {
+          "company": "Oxstren Wearable Technologies",
+          "status": "No Match",
+          "checkedAt": "2025-12-23T08:16:12.413Z"
+        },
+        {
+          "company": "Optimumvalue Solutions",
+          "status": "No Match",
+          "checkedAt": "2025-12-23T08:16:12.413Z"
+        }
+      ],
+      "educationChecks": [
+        {
+          "institution": "Anjuman-I-Islam’s Kalsekar Technical Campus",
+          "degree": "Diploma",
+          "status": "No Match",
+          "checkedAt": "2025-12-23T08:16:12.413Z"
+        },
+        {
+          "institution": "Indala College of Engineering",
+          "degree": "Bachelor",
+          "status": "No Match",
+          "checkedAt": "2025-12-23T08:16:12.413Z"
+        }
+      ],
+      "summary": {
+        "totalEmploymentChecked": 3,
+        "totalEducationChecked": 2,
+        "flaggedEmployment": 0,
+        "flaggedEducation": 0
+      }
+    },
+    "bureau": {
+      "income": null,
+      "salary": null,
+      "rawData": {
+        "email": [
+          {
+            "value": "SHEHZAANMANSURI1@GMAIL.COM",
+            "reported_date": "2025-10-15",
+            "serial_number": "1"
+          }
+        ],
+        "phone": [
+          {
+            "value": "919372968706",
+            "reported_date": "2025-10-15",
+            "serial_number": "1"
+          },
+          {
+            "value": "9372968706",
+            "reported_date": "2025-10-15",
+            "serial_number": "2"
+          }
+        ],
+        "address": [
+          {
+            "type": "Primary",
+            "state": "MH",
+            "pincode": "400083",
+            "detailed_address": "2ND FLOOR 3454/262 GROUP  NO 2 TAGORE NA GAR VIKHROLI EAST MUMBAI",
+            "date_of_reporting": "2025-10-15"
+          },
+          {
+            "type": "Office",
+            "state": "MH",
+            "pincode": "400083",
+            "detailed_address": "NOT APPLICABLE SAME SAME",
+            "date_of_reporting": "2025-10-15"
+          },
+          {
+            "type": "Permanent",
+            "state": "MH",
+            "pincode": "400083",
+            "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+            "date_of_reporting": "2025-01-15"
+          },
+          {
+            "type": "Permanent",
+            "state": "MH",
+            "pincode": "400083",
+            "detailed_address": "C-O ABDUL BASHIR MANSURI 2ND FLOOR  3454-262 GROUP  NO 2 TAGORE NAGAR  VIKHROLI EAST MUMBAI",
+            "date_of_reporting": "2025-01-15"
+          },
+          {
+            "type": "Permanent",
+            "state": "MH",
+            "pincode": "400083",
+            "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+            "date_of_reporting": "2024-12-31"
+          }
+        ],
+        "score_detail": [
+          {
+            "name": "ERS4.0",
+            "type": "ERS",
+            "value": "851",
+            "version": "4.0",
+            "scoring_elements": [
+              {
+                "code": "702",
+                "type": "RES",
+                "description": "Total Credit Exposure"
+              },
+              {
+                "code": "703",
+                "type": "RES",
+                "description": "Total Utilization"
+              },
+              {
+                "code": "709",
+                "type": "RES",
+                "description": "Non Retail Trades"
+              }
+            ]
+          }
+        ],
+        "account_detail": [
+          {
+            "open": "Yes",
+            "source": "INDIVIDUAL",
+            "balance": "0",
+            "date_opened": "2025-09-10",
+            "institution": "ICICI BANK LIMITED",
+            "account_type": "Credit Card",
+            "date_reported": "2025-11-15",
+            "account_number": "XXXXXXXXXXXX1274",
+            "account_status": "Current Account",
+            "ownership_type": "Individual",
+            "past_due_amount": "0",
+            "last_four_year_history_data": [
+              {
+                "key": "11-25",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "10-25",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              }
+            ]
+          },
+          {
+            "open": "No",
+            "reason": "Closed Account",
+            "source": "INDIVIDUAL",
+            "balance": "0",
+            "date_closed": "2025-04-21",
+            "date_opened": "2024-03-22",
+            "institution": "Kotak Mahindra Bank Ltd",
+            "account_type": "Secured Credit Card",
+            "date_reported": "2025-04-30",
+            "account_number": "XXXXXXXXXXXX1321",
+            "account_status": "Closed Account",
+            "ownership_type": "Individual",
+            "past_due_amount": "0",
+            "last_four_year_history_data": [
+              {
+                "key": "04-25",
+                "payment_status": "CLSD",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "03-25",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "02-25",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "01-25",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "12-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "11-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "10-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "09-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "08-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "07-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "06-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "05-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "04-24",
+                "payment_status": "000",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              },
+              {
+                "key": "03-24",
+                "payment_status": "NEW",
+                "suit_filed_status": "*",
+                "asset_classification_status": "*"
+              }
+            ]
+          }
+        ],
+        "account_summary": {
+          "oldest_account": "Secured Credit Card on 22-03-2024",
+          "recent_account": "Credit Card on 10-09-2025",
+          "total_past_due": "0.00",
+          "number_of_accounts": "2",
+          "total_credit_limit": "180000.0",
+          "average_open_balance": "0.00",
+          "number_of_write_offs": "0",
+          "total_balance_amount": "0.00",
+          "total_highest_credit": "1643.00",
+          "single_highest_credit": "1643.00",
+          "total_sanction_amount": "0.00",
+          "single_highest_balance": "0.00",
+          "number_of_active_accounts": "1",
+          "number_of_past_due_accounts": "0",
+          "total_monthly_payment_amount": "0.00",
+          "single_highest_sanction_amount": "0.00",
+          "number_of_zero_balance_accounts": "1"
+        },
+        "list_of_institution": [
+          {
+            "institution_name": "ICICI BANK LIMITED",
+            "number_of_open_accounts": 1,
+            "number_of_total_accounts": 1
+          },
+          {
+            "institution_name": "Kotak Mahindra Bank Ltd",
+            "number_of_open_accounts": 0,
+            "number_of_total_accounts": 1,
+            "longest_duration_of_closed_accounts": 396
+          }
+        ],
+        "personal_information": {
+          "age": "21",
+          "gender": "Male",
+          "full_name": "SHEHZAAN MANSURI",
+          "first_name": "SHEHZAAN",
+          "date_of_birth": "2004-04-11"
+        },
+        "national_document_data": {
+          "pan": [
+            {
+              "value": "HLHPM7762N",
+              "reported_date": "2025-10-15",
+              "serial_number": "1"
+            }
+          ]
+        }
+      },
+      "verifiedAt": "2025-12-23T08:16:12.415Z",
+      "designation": null
+    },
+    "uan": {
+      "method": "automated",
+      "status": "completed",
+      "attempts": [],
+      "automated": {
+        "status": "completed",
+        "message": "Automated UAN verification completed successfully",
+        "success": true,
+        "uanNumber": "102156460570",
+        "passbookData": {
+          "code": "1022",
+          "message": "Passbook fetched",
+          "passbook_data": {
+            "uan": "102156460570",
+            "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "gender": "MALE",
+            "mobile": "9372968706",
+            "employers": [
+              {
+                "member_id": "THVSH02213450000019525",
+                "date_of_exit": "2025-03-31",
+                "service_period": "4 Months",
+                "date_of_joining": "2024-11-22",
+                "passbook_entries": [
+                  {
+                    "year": "2025",
+                    "month": "03",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 042025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-04-11"
+                  },
+                  {
+                    "year": "2025",
+                    "month": "02",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 032025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-03-12"
+                  },
+                  {
+                    "year": "2025",
+                    "month": "01",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 022025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-02-14"
+                  },
+                  {
+                    "year": "2024",
+                    "month": "12",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 012025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-01-14"
+                  }
+                ],
+                "organization_type": "NON_EXEMPTED",
+                "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD.",
+                "total_pension_share": 5000,
+                "total_employee_share": 7237,
+                "total_employer_share": 2211
+              }
+            ],
+            "date_of_birth": "2004-04-11",
+            "guardian_name": "BASHIR"
+          }
+        },
+        "employmentData": [
+          {
+            "member_id": "THVSH02213450000019525",
+            "date_of_exit": "2025-03-31",
+            "date_of_joining": "2024-11-22",
+            "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+          }
+        ],
+        "passbookReason": ["Ongoing employment detected (null exit date)"],
+        "passbookRequired": true
+      },
+      "uanNumber": "102156460570",
+      "initiatedAt": "2025-12-23T08:06:47.407Z",
+      "passbookData": {
+        "code": "1022",
+        "message": "Passbook fetched",
+        "passbook_data": {
+          "uan": "102156460570",
+          "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+          "gender": "MALE",
+          "mobile": "9372968706",
+          "employers": [
+            {
+              "member_id": "THVSH02213450000019525",
+              "date_of_exit": "2025-03-31",
+              "service_period": "4 Months",
+              "date_of_joining": "2024-11-22",
+              "passbook_entries": [
+                {
+                  "year": "2025",
+                  "month": "03",
+                  "status": "Credited",
+                  "description": "Cont. For Due-Month 042025",
+                  "pension_share": "1,250",
+                  "employee_share": "1,800",
+                  "employer_share": "550",
+                  "date_of_approval": "2025-04-11"
+                },
+                {
+                  "year": "2025",
+                  "month": "02",
+                  "status": "Credited",
+                  "description": "Cont. For Due-Month 032025",
+                  "pension_share": "1,250",
+                  "employee_share": "1,800",
+                  "employer_share": "550",
+                  "date_of_approval": "2025-03-12"
+                },
+                {
+                  "year": "2025",
+                  "month": "01",
+                  "status": "Credited",
+                  "description": "Cont. For Due-Month 022025",
+                  "pension_share": "1,250",
+                  "employee_share": "1,800",
+                  "employer_share": "550",
+                  "date_of_approval": "2025-02-14"
+                },
+                {
+                  "year": "2024",
+                  "month": "12",
+                  "status": "Credited",
+                  "description": "Cont. For Due-Month 012025",
+                  "pension_share": "1,250",
+                  "employee_share": "1,800",
+                  "employer_share": "550",
+                  "date_of_approval": "2025-01-14"
+                }
+              ],
+              "organization_type": "NON_EXEMPTED",
+              "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD.",
+              "total_pension_share": 5000,
+              "total_employee_share": 7237,
+              "total_employer_share": 2211
+            }
+          ],
+          "date_of_birth": "2004-04-11",
+          "guardian_name": "BASHIR"
+        }
+      },
+      "employmentData": [
+        {
+          "member_id": "THVSH02213450000019525",
+          "date_of_exit": "2025-03-31",
+          "date_of_joining": "2024-11-22",
+          "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+        }
+      ],
+      "passbookReason": ["Ongoing employment detected (null exit date)"],
+      "passbookRequired": true
+    }
+  },
+  "rawData": {
+    "verificationResults": {
+      "crc": {
+        "status": "pending",
+        "jobName": "Liilmmra_Detailed_CRC_mafa:23-12-2025 13:45",
+        "verifyId": "694a4fccaf67be615de9d470",
+        "statusMsg": "Case Inserted Successfully",
+        "statusCode": 200,
+        "initiatedAt": "2025-12-23T08:16:12.403Z"
+      },
+      "dnh": {
+        "status": "Green",
+        "flagged": false,
+        "message": "✓ No matches found in Do Not Hire list",
+        "verifiedAt": "2025-12-23T08:16:12.413Z",
+        "totalMatches": 0,
+        "educationChecked": 2,
+        "educationMatches": [],
+        "employmentChecked": 3,
+        "employmentMatches": []
+      },
+      "uan": {
+        "method": "automated",
+        "status": "completed",
+        "attempts": [],
+        "automated": {
+          "status": "completed",
+          "message": "Automated UAN verification completed successfully",
+          "success": true,
+          "uanNumber": "102156460570",
+          "passbookData": {
+            "code": "1022",
+            "message": "Passbook fetched",
+            "passbook_data": {
+              "uan": "102156460570",
+              "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+              "gender": "MALE",
+              "mobile": "9372968706",
+              "employers": [
+                {
+                  "member_id": "THVSH02213450000019525",
+                  "date_of_exit": "2025-03-31",
+                  "service_period": "4 Months",
+                  "date_of_joining": "2024-11-22",
+                  "passbook_entries": [
+                    {
+                      "year": "2025",
+                      "month": "03",
+                      "status": "Credited",
+                      "description": "Cont. For Due-Month 042025",
+                      "pension_share": "1,250",
+                      "employee_share": "1,800",
+                      "employer_share": "550",
+                      "date_of_approval": "2025-04-11"
+                    },
+                    {
+                      "year": "2025",
+                      "month": "02",
+                      "status": "Credited",
+                      "description": "Cont. For Due-Month 032025",
+                      "pension_share": "1,250",
+                      "employee_share": "1,800",
+                      "employer_share": "550",
+                      "date_of_approval": "2025-03-12"
+                    },
+                    {
+                      "year": "2025",
+                      "month": "01",
+                      "status": "Credited",
+                      "description": "Cont. For Due-Month 022025",
+                      "pension_share": "1,250",
+                      "employee_share": "1,800",
+                      "employer_share": "550",
+                      "date_of_approval": "2025-02-14"
+                    },
+                    {
+                      "year": "2024",
+                      "month": "12",
+                      "status": "Credited",
+                      "description": "Cont. For Due-Month 012025",
+                      "pension_share": "1,250",
+                      "employee_share": "1,800",
+                      "employer_share": "550",
+                      "date_of_approval": "2025-01-14"
+                    }
+                  ],
+                  "organization_type": "NON_EXEMPTED",
+                  "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD.",
+                  "total_pension_share": 5000,
+                  "total_employee_share": 7237,
+                  "total_employer_share": 2211
+                }
+              ],
+              "date_of_birth": "2004-04-11",
+              "guardian_name": "BASHIR"
+            }
+          },
+          "employmentData": [
+            {
+              "member_id": "THVSH02213450000019525",
+              "date_of_exit": "2025-03-31",
+              "date_of_joining": "2024-11-22",
+              "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+            }
+          ],
+          "passbookReason": ["Ongoing employment detected (null exit date)"],
+          "passbookRequired": true
+        },
+        "uanNumber": "102156460570",
+        "initiatedAt": "2025-12-23T08:06:47.407Z",
+        "passbookData": {
+          "code": "1022",
+          "message": "Passbook fetched",
+          "passbook_data": {
+            "uan": "102156460570",
+            "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "gender": "MALE",
+            "mobile": "9372968706",
+            "employers": [
+              {
+                "member_id": "THVSH02213450000019525",
+                "date_of_exit": "2025-03-31",
+                "service_period": "4 Months",
+                "date_of_joining": "2024-11-22",
+                "passbook_entries": [
+                  {
+                    "year": "2025",
+                    "month": "03",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 042025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-04-11"
+                  },
+                  {
+                    "year": "2025",
+                    "month": "02",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 032025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-03-12"
+                  },
+                  {
+                    "year": "2025",
+                    "month": "01",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 022025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-02-14"
+                  },
+                  {
+                    "year": "2024",
+                    "month": "12",
+                    "status": "Credited",
+                    "description": "Cont. For Due-Month 012025",
+                    "pension_share": "1,250",
+                    "employee_share": "1,800",
+                    "employer_share": "550",
+                    "date_of_approval": "2025-01-14"
+                  }
+                ],
+                "organization_type": "NON_EXEMPTED",
+                "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD.",
+                "total_pension_share": 5000,
+                "total_employee_share": 7237,
+                "total_employer_share": 2211
+              }
+            ],
+            "date_of_birth": "2004-04-11",
+            "guardian_name": "BASHIR"
+          }
+        },
+        "employmentData": [
+          {
+            "member_id": "THVSH02213450000019525",
+            "date_of_exit": "2025-03-31",
+            "date_of_joining": "2024-11-22",
+            "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+          }
+        ],
+        "passbookReason": ["Ongoing employment detected (null exit date)"],
+        "passbookRequired": true
+      },
+      "cibil": {
+        "verifiedAt": "2025-12-23T08:16:12.415Z",
+        "creditScore": "851",
+        "rawScoreDetail": [
+          {
+            "name": "ERS4.0",
+            "type": "ERS",
+            "value": "851",
+            "version": "4.0",
+            "scoring_elements": [
+              {
+                "code": "702",
+                "type": "RES",
+                "description": "Total Credit Exposure"
+              },
+              {
+                "code": "703",
+                "type": "RES",
+                "description": "Total Utilization"
+              },
+              {
+                "code": "709",
+                "type": "RES",
+                "description": "Non Retail Trades"
+              }
+            ]
+          }
+        ]
+      },
+      "bureau": {
+        "income": null,
+        "salary": null,
+        "rawData": {
+          "email": [
+            {
+              "value": "SHEHZAANMANSURI1@GMAIL.COM",
+              "reported_date": "2025-10-15",
+              "serial_number": "1"
+            }
+          ],
+          "phone": [
+            {
+              "value": "919372968706",
+              "reported_date": "2025-10-15",
+              "serial_number": "1"
+            },
+            {
+              "value": "9372968706",
+              "reported_date": "2025-10-15",
+              "serial_number": "2"
+            }
+          ],
+          "address": [
+            {
+              "type": "Primary",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454/262 GROUP  NO 2 TAGORE NA GAR VIKHROLI EAST MUMBAI",
+              "date_of_reporting": "2025-10-15"
+            },
+            {
+              "type": "Office",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "NOT APPLICABLE SAME SAME",
+              "date_of_reporting": "2025-10-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+              "date_of_reporting": "2025-01-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "C-O ABDUL BASHIR MANSURI 2ND FLOOR  3454-262 GROUP  NO 2 TAGORE NAGAR  VIKHROLI EAST MUMBAI",
+              "date_of_reporting": "2025-01-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+              "date_of_reporting": "2024-12-31"
+            }
+          ],
+          "score_detail": [
+            {
+              "name": "ERS4.0",
+              "type": "ERS",
+              "value": "851",
+              "version": "4.0",
+              "scoring_elements": [
+                {
+                  "code": "702",
+                  "type": "RES",
+                  "description": "Total Credit Exposure"
+                },
+                {
+                  "code": "703",
+                  "type": "RES",
+                  "description": "Total Utilization"
+                },
+                {
+                  "code": "709",
+                  "type": "RES",
+                  "description": "Non Retail Trades"
+                }
+              ]
+            }
+          ],
+          "account_detail": [
+            {
+              "open": "Yes",
+              "source": "INDIVIDUAL",
+              "balance": "0",
+              "date_opened": "2025-09-10",
+              "institution": "ICICI BANK LIMITED",
+              "account_type": "Credit Card",
+              "date_reported": "2025-11-15",
+              "account_number": "XXXXXXXXXXXX1274",
+              "account_status": "Current Account",
+              "ownership_type": "Individual",
+              "past_due_amount": "0",
+              "last_four_year_history_data": [
+                {
+                  "key": "11-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "10-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                }
+              ]
+            },
+            {
+              "open": "No",
+              "reason": "Closed Account",
+              "source": "INDIVIDUAL",
+              "balance": "0",
+              "date_closed": "2025-04-21",
+              "date_opened": "2024-03-22",
+              "institution": "Kotak Mahindra Bank Ltd",
+              "account_type": "Secured Credit Card",
+              "date_reported": "2025-04-30",
+              "account_number": "XXXXXXXXXXXX1321",
+              "account_status": "Closed Account",
+              "ownership_type": "Individual",
+              "past_due_amount": "0",
+              "last_four_year_history_data": [
+                {
+                  "key": "04-25",
+                  "payment_status": "CLSD",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "03-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "02-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "01-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "12-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "11-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "10-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "09-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "08-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "07-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "06-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "05-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "04-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "03-24",
+                  "payment_status": "NEW",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                }
+              ]
+            }
+          ],
+          "account_summary": {
+            "oldest_account": "Secured Credit Card on 22-03-2024",
+            "recent_account": "Credit Card on 10-09-2025",
+            "total_past_due": "0.00",
+            "number_of_accounts": "2",
+            "total_credit_limit": "180000.0",
+            "average_open_balance": "0.00",
+            "number_of_write_offs": "0",
+            "total_balance_amount": "0.00",
+            "total_highest_credit": "1643.00",
+            "single_highest_credit": "1643.00",
+            "total_sanction_amount": "0.00",
+            "single_highest_balance": "0.00",
+            "number_of_active_accounts": "1",
+            "number_of_past_due_accounts": "0",
+            "total_monthly_payment_amount": "0.00",
+            "single_highest_sanction_amount": "0.00",
+            "number_of_zero_balance_accounts": "1"
+          },
+          "list_of_institution": [
+            {
+              "institution_name": "ICICI BANK LIMITED",
+              "number_of_open_accounts": 1,
+              "number_of_total_accounts": 1
+            },
+            {
+              "institution_name": "Kotak Mahindra Bank Ltd",
+              "number_of_open_accounts": 0,
+              "number_of_total_accounts": 1,
+              "longest_duration_of_closed_accounts": 396
+            }
+          ],
+          "personal_information": {
+            "age": "21",
+            "gender": "Male",
+            "full_name": "SHEHZAAN MANSURI",
+            "first_name": "SHEHZAAN",
+            "date_of_birth": "2004-04-11"
+          },
+          "national_document_data": {
+            "pan": [
+              {
+                "value": "HLHPM7762N",
+                "reported_date": "2025-10-15",
+                "serial_number": "1"
+              }
+            ]
+          }
+        },
+        "verifiedAt": "2025-12-23T08:16:12.415Z",
+        "designation": null
+      },
+      "resume": {
+        "fileName": "Resume.pdf",
+        "filePath": "D:\\Projects\\LIILMMRA\\RV\\resume-validation-backend\\uploads\\rv_1ed2884f23e249468f6314b051a1c8b0-1766477220245-413848199.pdf",
+        "metadata": {
+          "fields": {
+            "hasEducation": true,
+            "hasExperience": true,
+            "educationCount": 2,
+            "experienceCount": 3
+          },
+          "method": "pdf_text_extraction",
+          "fileSize": 73934,
+          "mimeType": "application/pdf",
+          "parsedAt": "2025-12-23T08:07:03.096Z",
+          "wordCount": 651,
+          "confidence": 100,
+          "extractedAt": "2025-12-23T08:07:00.411Z",
+          "characterCount": 5037
+        },
+        "education": [
+          {
+            "year": "2022",
+            "field": "Computer Engineering",
+            "month": null,
+            "degree": "Diploma",
+            "percentage": null,
+            "institution": "Anjuman-I-Islam’s Kalsekar Technical Campus"
+          },
+          {
+            "year": null,
+            "field": "Computer Engineering",
+            "month": null,
+            "degree": "Bachelor",
+            "percentage": null,
+            "institution": "Indala College of Engineering"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Eximius Management",
+            "current": true,
+            "endDate": "Present",
+            "position": "Software Engineer",
+            "startDate": "01-11-24"
+          },
+          {
+            "company": "Oxstren Wearable Technologies",
+            "current": false,
+            "endDate": "01-05-24",
+            "position": "Senior Application Developer",
+            "startDate": "01-04-23"
+          },
+          {
+            "company": "Optimumvalue Solutions",
+            "current": false,
+            "endDate": "01-03-23",
+            "position": "Software Engineer",
+            "startDate": "01-03-22"
+          }
+        ],
+        "uploadedAt": "2025-12-23T08:07:03.100Z"
+      },
+      "addresses": {
+        "current": {
+          "status": "verified",
+          "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+          "pincode": "400083",
+          "isChanged": false,
+          "confidence": 100,
+          "finalMethod": "bureau_api",
+          "originalAddress": null,
+          "date_of_reporting": "2025-10-15",
+          "verificationSteps": [
+            {
+              "tier": 1,
+              "method": "bureau_api",
+              "status": "success",
+              "timestamp": "2025-12-23T08:16:02.305Z",
+              "confidence": 100,
+              "matchedAddress": "2ND FLOOR 3454/262 GROUP  NO 2 TAGORE NA GAR VIKHROLI EAST MUMBAI"
+            }
+          ]
+        },
+        "permanent": {
+          "status": "same_as_current",
+          "message": "Permanent address is same as current address",
+          "verificationMethod": "none"
+        },
+        "overallStatus": "verified",
+        "referenceDocuments": {
+          "current": [],
+          "permanent": []
+        }
+      },
+      "bureauData": {
+        "code": "1005",
+        "message": "Fetched Bureau Profile.",
+        "profile_data": {
+          "email": [
+            {
+              "value": "SHEHZAANMANSURI1@GMAIL.COM",
+              "reported_date": "2025-10-15",
+              "serial_number": "1"
+            }
+          ],
+          "phone": [
+            {
+              "value": "919372968706",
+              "reported_date": "2025-10-15",
+              "serial_number": "1"
+            },
+            {
+              "value": "9372968706",
+              "reported_date": "2025-10-15",
+              "serial_number": "2"
+            }
+          ],
+          "address": [
+            {
+              "type": "Primary",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454/262 GROUP  NO 2 TAGORE NA GAR VIKHROLI EAST MUMBAI",
+              "date_of_reporting": "2025-10-15"
+            },
+            {
+              "type": "Office",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "NOT APPLICABLE SAME SAME",
+              "date_of_reporting": "2025-10-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+              "date_of_reporting": "2025-01-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "C-O ABDUL BASHIR MANSURI 2ND FLOOR  3454-262 GROUP  NO 2 TAGORE NAGAR  VIKHROLI EAST MUMBAI",
+              "date_of_reporting": "2025-01-15"
+            },
+            {
+              "type": "Permanent",
+              "state": "MH",
+              "pincode": "400083",
+              "detailed_address": "2ND FLOOR 3454-262GROUP  NO 2 TAGORE NAGARVIKHROLI EAST MUMBAI MUMBAI",
+              "date_of_reporting": "2024-12-31"
+            }
+          ],
+          "score_detail": [
+            {
+              "name": "ERS4.0",
+              "type": "ERS",
+              "value": "851",
+              "version": "4.0",
+              "scoring_elements": [
+                {
+                  "code": "702",
+                  "type": "RES",
+                  "description": "Total Credit Exposure"
+                },
+                {
+                  "code": "703",
+                  "type": "RES",
+                  "description": "Total Utilization"
+                },
+                {
+                  "code": "709",
+                  "type": "RES",
+                  "description": "Non Retail Trades"
+                }
+              ]
+            }
+          ],
+          "account_detail": [
+            {
+              "open": "Yes",
+              "source": "INDIVIDUAL",
+              "balance": "0",
+              "date_opened": "2025-09-10",
+              "institution": "ICICI BANK LIMITED",
+              "account_type": "Credit Card",
+              "date_reported": "2025-11-15",
+              "account_number": "XXXXXXXXXXXX1274",
+              "account_status": "Current Account",
+              "ownership_type": "Individual",
+              "past_due_amount": "0",
+              "last_four_year_history_data": [
+                {
+                  "key": "11-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "10-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                }
+              ]
+            },
+            {
+              "open": "No",
+              "reason": "Closed Account",
+              "source": "INDIVIDUAL",
+              "balance": "0",
+              "date_closed": "2025-04-21",
+              "date_opened": "2024-03-22",
+              "institution": "Kotak Mahindra Bank Ltd",
+              "account_type": "Secured Credit Card",
+              "date_reported": "2025-04-30",
+              "account_number": "XXXXXXXXXXXX1321",
+              "account_status": "Closed Account",
+              "ownership_type": "Individual",
+              "past_due_amount": "0",
+              "last_four_year_history_data": [
+                {
+                  "key": "04-25",
+                  "payment_status": "CLSD",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "03-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "02-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "01-25",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "12-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "11-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "10-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "09-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "08-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "07-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "06-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "05-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "04-24",
+                  "payment_status": "000",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                },
+                {
+                  "key": "03-24",
+                  "payment_status": "NEW",
+                  "suit_filed_status": "*",
+                  "asset_classification_status": "*"
+                }
+              ]
+            }
+          ],
+          "account_summary": {
+            "oldest_account": "Secured Credit Card on 22-03-2024",
+            "recent_account": "Credit Card on 10-09-2025",
+            "total_past_due": "0.00",
+            "number_of_accounts": "2",
+            "total_credit_limit": "180000.0",
+            "average_open_balance": "0.00",
+            "number_of_write_offs": "0",
+            "total_balance_amount": "0.00",
+            "total_highest_credit": "1643.00",
+            "single_highest_credit": "1643.00",
+            "total_sanction_amount": "0.00",
+            "single_highest_balance": "0.00",
+            "number_of_active_accounts": "1",
+            "number_of_past_due_accounts": "0",
+            "total_monthly_payment_amount": "0.00",
+            "single_highest_sanction_amount": "0.00",
+            "number_of_zero_balance_accounts": "1"
+          },
+          "list_of_institution": [
+            {
+              "institution_name": "ICICI BANK LIMITED",
+              "number_of_open_accounts": 1,
+              "number_of_total_accounts": 1
+            },
+            {
+              "institution_name": "Kotak Mahindra Bank Ltd",
+              "number_of_open_accounts": 0,
+              "number_of_total_accounts": 1,
+              "longest_duration_of_closed_accounts": 396
+            }
+          ],
+          "personal_information": {
+            "age": "21",
+            "gender": "Male",
+            "full_name": "SHEHZAAN MANSURI",
+            "first_name": "SHEHZAAN",
+            "date_of_birth": "2004-04-11"
+          },
+          "national_document_data": {
+            "pan": [
+              {
+                "value": "HLHPM7762N",
+                "reported_date": "2025-10-15",
+                "serial_number": "1"
+              }
+            ]
+          }
+        }
+      },
+      "employment": {
+        "success": true,
+        "resumeName": "Unknown",
+        "verifiedAt": "2025-12-23T08:16:12.061Z",
+        "comparisons": [
+          {
+            "Status": "Red",
+            "Company": "Eximius Management",
+            "Remarks": "CRITICAL: Resume claims CURRENT employment at Eximius Management (01-11-24 - Present), UAN records confirm employment from 2024-11-22, but passbook database shows ZERO contributions in last 3 months (23/09/2025 to 23/12/2025). Employment has ENDED despite resume claims.",
+            "UAN_Claim": "2024-11-22 - 2025-03-31",
+            "Proof_Remark": "Passbook records confirm employment at M/S.EXIMUS MANAGEMENT PVT.LTD. with 4 months of PF contributions from December 2024 to March 2025, total employee contributions: ₹7,200, total employer contributions: ₹2,200, indicating consistent employment during this period. However, no contributions are recorded after March 2025.",
+            "Resume_Claim": "01-11-24 - Present",
+            "PF_Deductions": [
+              {
+                "status": "Credited",
+                "month_year": "2025-03",
+                "description": "Cont. For Due-Month 042025",
+                "pension_share": "1,250",
+                "employee_share": "1,800",
+                "employer_share": "550"
+              },
+              {
+                "status": "Credited",
+                "month_year": "2025-02",
+                "description": "Cont. For Due-Month 032025",
+                "pension_share": "1,250",
+                "employee_share": "1,800",
+                "employer_share": "550"
+              },
+              {
+                "status": "Credited",
+                "month_year": "2025-01",
+                "description": "Cont. For Due-Month 022025",
+                "pension_share": "1,250",
+                "employee_share": "1,800",
+                "employer_share": "550"
+              },
+              {
+                "status": "Credited",
+                "month_year": "2024-12",
+                "description": "Cont. For Due-Month 012025",
+                "pension_share": "1,250",
+                "employee_share": "1,800",
+                "employer_share": "550"
+              }
+            ],
+            "Latest_PF_Deductions": [
+              {
+                "status": "Not Credited",
+                "month_year": "2025-12",
+                "description": "No Contribution",
+                "pension_share": "0",
+                "employee_share": "0",
+                "employer_share": "0"
+              },
+              {
+                "status": "Not Credited",
+                "month_year": "2025-11",
+                "description": "No Contribution",
+                "pension_share": "0",
+                "employee_share": "0",
+                "employer_share": "0"
+              },
+              {
+                "status": "Not Credited",
+                "month_year": "2025-10",
+                "description": "No Contribution",
+                "pension_share": "0",
+                "employee_share": "0",
+                "employer_share": "0"
+              }
+            ],
+            "Establishment_Details": {
+              "member_id": "THVSH02213450000019525",
+              "service_period": "12 Months",
+              "organization_type": "NON_EXEMPTED",
+              "establishment_name": "M/S.EXIMUS MANAGEMENT PVT.LTD."
+            }
+          },
+          {
+            "Status": "Amber",
+            "Company": "Oxstren Wearable Technologies",
+            "Remarks": "Employment not found in UAN records",
+            "UAN_Claim": "N/A",
+            "Proof_Remark": "",
+            "Resume_Claim": "01-04-23 - 01-05-24",
+            "PF_Deductions": [],
+            "Latest_PF_Deductions": [],
+            "Establishment_Details": {
+              "member_id": null,
+              "service_period": null,
+              "organization_type": null,
+              "establishment_name": null
+            }
+          },
+          {
+            "Status": "Amber",
+            "Company": "Optimumvalue Solutions",
+            "Remarks": "Employment not found in UAN records",
+            "UAN_Claim": "N/A",
+            "Proof_Remark": "",
+            "Resume_Claim": "01-03-22 - 01-03-23",
+            "PF_Deductions": [],
+            "Latest_PF_Deductions": [],
+            "Establishment_Details": {
+              "member_id": null,
+              "service_period": null,
+              "organization_type": null,
+              "establishment_name": null
+            }
+          }
+        ],
+        "finalRemark": "Overall Status: Red. Eximius Management: Resume claims CURRENT employment, but passbook data shows employment ended in March 2025. Oxstren Wearable Technologies: Employment not found in UAN records. Optimumvalue Solutions: Employment not found in UAN records.",
+        "totalClaims": 3,
+        "overallStatus": "Red",
+        "totalUANRecords": 1
+      },
+      "references": [],
+      "courtRecords": {
+        "status": "Pending",
+        "summary": "Court record check in progress. Report will be available via webhook.",
+        "severity": "low",
+        "casesFound": 0,
+        "verifiedAt": "2025-12-23T08:16:12.405Z",
+        "caseDetails": "None"
+      },
+      "uploadedDocuments": [
+        {
+          "fileName": "VectorShift - Frontend Technical Assessment Instructions.pdf",
+          "filePath": "D:\\Projects\\LIILMMRA\\RV\\resume-validation-backend\\uploads\\rv_1ed2884f23e249468f6314b051a1c8b0-1766477243475-716433901.pdf",
+          "fileSize": 49182,
+          "mimeType": "application/pdf",
+          "uploadedAt": "2025-12-23T08:07:23.578Z",
+          "description": "",
+          "documentName": "3 Months Salary Slip (1)",
+          "documentType": "other",
+          "requiredDocumentId": 1
+        },
+        {
+          "fileName": "Screenshot 2025-12-22 150701.png",
+          "filePath": "D:\\Projects\\LIILMMRA\\RV\\resume-validation-backend\\uploads\\rv_1ed2884f23e249468f6314b051a1c8b0-1766477243476-898976829.png",
+          "fileSize": 455,
+          "mimeType": "image/png",
+          "uploadedAt": "2025-12-23T08:07:23.578Z",
+          "description": "",
+          "documentName": "3 Months Salary Slip (2)",
+          "documentType": "other",
+          "requiredDocumentId": 2
+        },
+        {
+          "fileName": "Screenshot 2025-12-22 150701.png",
+          "filePath": "D:\\Projects\\LIILMMRA\\RV\\resume-validation-backend\\uploads\\rv_1ed2884f23e249468f6314b051a1c8b0-1766477243476-771007845.png",
+          "fileSize": 455,
+          "mimeType": "image/png",
+          "uploadedAt": "2025-12-23T08:07:23.578Z",
+          "description": "",
+          "documentName": "3 Months Salary Slip (3)",
+          "documentType": "other",
+          "requiredDocumentId": 3
+        }
+      ],
+      "documentValidation": {
+        "uploaded": 3,
+        "validatedAt": "2025-12-23T08:07:23.578Z",
+        "totalRequired": 3,
+        "missingDocuments": [],
+        "allRequiredUploaded": true
+      }
+    },
+    "fetchedData": {
+      "documents": [
+        {
+          "uri": "in.gov.uidai-ADHAR-bc0e421ddfc92dd7cda7a5da6f144e22",
+          "name": "Aadhaar Card",
+          "type": "aadhaar",
+          "doc_type": "ADHAR",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "J/O7U3sflQVXh2UeL9F05Dx8DSdWJ7scUCPHmQ/EQPY=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "xSWjVt2j8l+j+biXGXsXzj+RVqMph90cfldfpRrP/WN4pcQUYR0SRoIIDQrPdlWoQjXLGXHkcG+808JOjqOyRcI0il2bJ5f3jTIQ7ulQhOJz9ORKT4EHyWKuKGnQ4aQFczIlv8tDLoYcrOdL9CNTi2WFSEHbC6gB73VfPs0XbDSTQ+KoQfEKy50n4BelHCG+MqJgk5Zu2geHQB/eKMospXE52DDNWwyyfnB2LRFcCKYWYLQmlRTy0j9BzXSrOsOduiu4lmTSHV/6eJgmvwV9hWyItv0QNQmKp3hrt48i/6CwgoCuF2pHW3KyLa8C3jqhxHpBe9IxFUVWGdPdXJNdUA=="
+                  },
+                  "CertificateData": {
+                    "KycRes": {
+                      "ts": "2025-09-25T15:47:36.911+05:30",
+                      "ret": "Y",
+                      "ttl": "2026-09-25T15:47:36",
+                      "txn": "UKC:582aca511bc99f79858ebdfb2ab7662920250925154647",
+                      "code": "b9b763cc860142a394a2d8e21d5d7e69",
+                      "UidData": {
+                        "Pht": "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",
+                        "Poa": {
+                          "co": "C/O: Abdul Bashir Mansuri",
+                          "pc": "400083",
+                          "po": "Tagore Nagar",
+                          "loc": "Vikhroli East",
+                          "vtc": "Mumbai",
+                          "dist": "Mumbai Suburban",
+                          "house": "2nd Floor, 3454/262",
+                          "state": "Maharashtra",
+                          "street": "Group No.2, Tagore Nagar",
+                          "country": "India",
+                          "subdist": "Kurla"
+                        },
+                        "Poi": {
+                          "dob": "11-04-2004",
+                          "name": "Shehzaan Abdul Bashir Mansuri",
+                          "gender": "M"
+                        },
+                        "tkn": "",
+                        "uid": "xxxxxxxx8361",
+                        "LData": {
+                          "co": "C/O: Abdul Bashir Mansuri",
+                          "pc": "400083",
+                          "loc": "Vikhroli East",
+                          "vtc": "Mumbai",
+                          "dist": "Mumbai Suburban",
+                          "lang": "23",
+                          "name": "Shehzaan Abdul Bashir Mansuri",
+                          "house": "2nd Floor, 3454/262",
+                          "state": "Maharashtra",
+                          "street": "Group No.2, Tagore Nagar",
+                          "country": " "
+                        }
+                      }
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "90a51158-b320-4c36-87bc-6b4931bafde9",
+              "timestamp": "2025-12-23T08:06:19.854Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 1451
+            },
+            "documentType": "aadhaar",
+            "extractedData": {
+              "email": null,
+              "phone": null,
+              "state": "Maharashtra",
+              "gender": "M",
+              "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+              "fullName": "Shehzaan Abdul Bashir Mansuri",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": null,
+              "mothersName": null,
+              "aadhaarNumber": "xxxxxxxx8361",
+              "documentVerified": true
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:19.873Z",
+          "extractedData": {
+            "email": null,
+            "phone": null,
+            "state": "Maharashtra",
+            "gender": "M",
+            "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+            "fullName": "Shehzaan Abdul Bashir Mansuri",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "mothersName": null,
+            "aadhaarNumber": "xxxxxxxx8361",
+            "documentVerified": true
+          }
+        },
+        {
+          "uri": "in.gov.transport-DRVLC-MH0320240028524",
+          "name": "Driving License",
+          "type": "driving_license",
+          "doc_type": "DRVLC",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "name": "Driving License",
+                  "type": "DRVLC",
+                  "number": "MH03 20240028524 ",
+                  "status": "Active",
+                  "IssuedBy": {
+                    "Organization": {
+                      "tin": "",
+                      "uid": "",
+                      "code": "",
+                      "name": "RTO,MUMBAI (EAST)",
+                      "type": "CG",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      }
+                    }
+                  },
+                  "IssuedTo": {
+                    "Person": {
+                      "age": "",
+                      "dob": "11-04-2004",
+                      "swd": "ABDUL BASHIR MANSURI",
+                      "uid": "",
+                      "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "Photo": {
+                        "": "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",
+                        "format": ""
+                      },
+                      "email": "",
+                      "phone": "",
+                      "title": "",
+                      "gender": "Male ",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "present",
+                        "house": "",
+                        "line1": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "Address2": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "permanent",
+                        "house": "",
+                        "line1": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "religion": "",
+                      "uidToken": "01002367TSc1vyMHWNmj5pfTTX7O3x1HjmDBFGbb7MDUzsU/a9Tfd5gE/35zOMWI0FlQv9Av",
+                      "dlNatName": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "aadhaarName": "",
+                      "swdIndicator": "G",
+                      "dlConcateName": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "maritalStatus": ""
+                    }
+                  },
+                  "issuedAt": "RTO,MUMBAI (EAST)",
+                  "language": "99",
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "S4HcdJMxTuK+ApbYJD/P/K/tN8Lhy7SWCnZJVKGvsIE=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "Q9fqld8BYkcFkQG0obQtCub/C8OCVYov6Wg+jNBVHDfOA6N6zKesOP5+Vwerx6MrvbS7K9fqz39MhzW0XEFhTy0Cqt3Tp/GvYfQZAXFR2mpjZ1XK6nRbTWVqb7HHvy7mmHx7TqLiwod4XbUoCvGiOvbw63EL0BTuLieoLWWi3NhnBC1bCT9Hiy6McmJ5I24TPP0H3oSWsWwNI3nTUKm0onCwcWmy3dR5bfZMKTNF8Cobc2bCCE5hERmfrTidvGK1dP+A9+eAX5Ls/bSWS2Myi3oIay903szIcL7cvKxnzubqyIxxtrUbrnVKR/D16KDkAamVF+9Efe6Z7dXcWJxTYA=="
+                  },
+                  "issueDate": "03-09-2024",
+                  "expiryDate": "10-04-2044",
+                  "prevNumber": "",
+                  "validFromDate": "03-09-2024",
+                  "CertificateData": {
+                    "DrivingLicense": {
+                      "Categories": {
+                        "Category": [
+                          {
+                            "code": "NT",
+                            "issueDate": "03-09-2024",
+                            "description": "LIGHT MOTOR VEHICLE",
+                            "endorseDate": "",
+                            "abbreviation": "LMV"
+                          },
+                          {
+                            "code": "NT",
+                            "issueDate": "03-09-2024",
+                            "description": "Motor Cycle with Gear(Non Transport)",
+                            "endorseDate": "",
+                            "abbreviation": "MCWG"
+                          }
+                        ]
+                      },
+                      "verifiedOn": "06-10-2025 02:42:58"
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "1de53d33-1390-47ea-9725-c13ec5aa8a22",
+              "timestamp": "2025-12-23T08:06:20.938Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 1045
+            },
+            "documentType": "driving_license",
+            "extractedData": {
+              "gender": "Male ",
+              "address": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+              "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+              "authority": null,
+              "issueDate": "03-09-2024",
+              "bloodGroup": null,
+              "expiryDate": "10-04-2044",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": "ABDUL BASHIR MANSURI",
+              "licenseNumber": "MH03 20240028524 ",
+              "currentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+              "vehicleClasses": [
+                "LIGHT MOTOR VEHICLE",
+                "Motor Cycle with Gear(Non Transport)"
+              ],
+              "documentVerified": true,
+              "permanentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:20.941Z",
+          "extractedData": {
+            "gender": "Male ",
+            "address": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "authority": null,
+            "issueDate": "03-09-2024",
+            "bloodGroup": null,
+            "expiryDate": "10-04-2044",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": "ABDUL BASHIR MANSURI",
+            "licenseNumber": "MH03 20240028524 ",
+            "currentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083",
+            "vehicleClasses": [
+              "LIGHT MOTOR VEHICLE",
+              "Motor Cycle with Gear(Non Transport)"
+            ],
+            "documentVerified": true,
+            "permanentAddress": "2nd Floor, 3454/262, Group No.2, Tagore Nagar Vikhroli East Tagore Na, Mumbai Kurla Mumbai Suburban Maharashtra, 400083"
+          }
+        },
+        {
+          "uri": "in.gov.pan-PANCR-HLHPM7762N",
+          "name": "PAN Verification Record",
+          "type": "pan",
+          "doc_type": "PANCR",
+          "document": {
+            "rawDocument": {
+              "data": {
+                "code": "1008",
+                "message": "Fetched issued file.",
+                "document": {
+                  "name": "PAN Verification Record",
+                  "type": "PANCR",
+                  "QRMeta": "iVBORw0KGgoAAAANSUhEUgAAAIoAAACKAQMAAABPSUAnAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACpUlEQVRIic3VscpkPQgGYCGt4K0E0gq5dcFW8FaEtILrzuzyF1/y13vK55zMJCa+AfhXn8pEUJoKOI+X3ElQa08iMQs1eJCb9diYFOpk+abUBRXbVv4PDYaT1cOU8EWCZ5/BksVpCA+qtP+ev2v8QQC8yqZoLwrlT3l+UCTbjKqY6jm23AkHDnLjRD2LPiMvxD3OsYRFcch+EM2twnMtmJbEcidhpTEycrBGTbhTlyP37yUhT1R5EJptSMKgtWl8SnghB8SNbpSHRzjcqcpld12kjjF9fv9CS3NLFORqxReJc1dkDVxKGt/J/6S1BvNG9b0yVj0od2gasVYknJA7VX+cahHIwSIPmoS+Ir1MYuiBO/GaKb9LvDZi7Af1BIBEqDc5wb/z+kkEg5gq0dMY/EGQIOE7SbtBD8KduEvnPUk/2IdgyJ1myfDRzXzG8IoHDTmTzeQgI8vnAFzITQPHthzFaCJ3Akn1/g9nWUv8QVxnMXvVwtTSB8nkQOXTO7aRFO7EiCLjrH5F9c2EC/k6J9kJd9QKftChXuqx2Bq5v713IVo2z/KtfVomf6Z6I+pd6HBxCEDYD9K5PKFTe0W/rQcx7ZrB0Xvchfou+yfNbqwOq/Lhdr7bcaHTp7bTQKgbdR2CB8Uh3oIUq6N5PGjZyQ2eTKOT4XOYLiQzpKPIQrZtN7iT2hpaBjE2jI0P4nN04AE8Umv5g0bPk4d1LveC6FPoC+0VdULBMUHxk0MXouo8jnnOROpYflDqMewTTDXq+OfauVBRkilXlWl+m+9CADaqA7R763QjPqhyrcCyLk/O7/V7Iekrt6sjuYrOt/ku1Icj/UApCZ1KeNHohuqri+N08smLlqLB7vBbwwnuJCiq3pewlIO9qHoNPI1rTao95E7/5vMLMr3u8JIWm7MAAAAASUVORK5CYII=",
+                  "number": "HLHPM7762N",
+                  "status": "A",
+                  "IssuedBy": {
+                    "Organization": {
+                      "tin": "",
+                      "uid": "",
+                      "code": "",
+                      "name": "Income Tax Department",
+                      "type": "CG",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      }
+                    }
+                  },
+                  "IssuedTo": {
+                    "Person": {
+                      "dob": "11-04-2004",
+                      "swd": "",
+                      "uid": "582aca511bc99f79858ebdfb2ab76629",
+                      "name": "SHEHZAAN ABDUL BASHIR MANSURI",
+                      "Photo": {
+                        "format": ""
+                      },
+                      "email": "",
+                      "phone": "",
+                      "title": "",
+                      "gender": "MALE",
+                      "Address": {
+                        "pin": "",
+                        "vtc": "",
+                        "type": "permanent",
+                        "house": "",
+                        "line1": "",
+                        "line2": "",
+                        "state": "",
+                        "country": "IN",
+                        "district": "",
+                        "landmark": "",
+                        "locality": ""
+                      },
+                      "religion": "",
+                      "swdIndicator": "",
+                      "maritalStatus": ""
+                    }
+                  },
+                  "issuedAt": "DigiLocker",
+                  "language": "99",
+                  "Signature": {
+                    "KeyInfo": {
+                      "X509Data": {
+                        "X509Certificate": [
+                          "MIIFUjCCBDqgAwIBAgIHAJnuuyguVTANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEPMA0GA1UECxMGU3ViLUNBMTMwMQYDVQQDEypTYWZlU2NyeXB0IHN1Yi1DQSBmb3IgRG9jdW1lbnQgU2lnbmVyIDIwMjIwHhcNMjMwODIyMDgyMTQ2WhcNMjYwMjExMDc1NzI4WjCBrjELMAkGA1UEBhMCSU4xJzAlBgNVBAoTHk5BVElPTkFMIEUtR09WRVJOQU5DRSBESVZJU0lPTjEnMCUGA1UECxMeTkFUSU9OQUwgRS1HT1ZFUk5BTkNFIERJVklTSU9OMQ8wDQYDVQQREwYxMTAwMDMxDjAMBgNVBAgTBURFTEhJMSwwKgYDVQQDEyNEUyBOQVRJT05BTCBFLUdPVkVSTkFOQ0UgRElWSVNJT04gMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANOK+NVHpaQfOWhrtKHkN07+tVnWQ7cILkVSBTElDgalJsMBqvGv4NnsuCMCrMNtJs+kqvcIfbY210y9bj/WtMIv8EaQWzDInMeYKuP8QWdFa8oAkB1WLrJMy5naxE+99U4tHWk44497q783r168wT4av/XF0YSnkMBIeoZY5OewsQpOQCVSg9ouf1Uc3TwsBqomhJRPNxPK9QJ1gkfZQBwyTirXM6AHWVyzQY1GQWBXpAbMqSEqmvxrDHfC/g0I2SpDtJlUf59hTLUe5E+IrR2Xxls4QU3DqBS9GQAqc/O5wuRqw2j3OI3k7deZTmkaQDlbftYuBA3vUnndaRUgEjUCAwEAAaOCAakwggGlMBMGA1UdIwQMMAqACEzEC7kvPc60MBEGA1UdDgQKBAhHY4kJC0TLGDCBlwYIKwYBBQUHAQEEgYowgYcwRQYIKwYBBQUHMAKGOWh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHREb2NTaWduZXIyMDIyLmNlcjA+BggrBgEFBQcwAYYyaHR0cDovL29jc3Auc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cDovL2NybDIuc2FmZXNjcnlwdC5jb20vU2FmZVNjcnlwdERvY1NpZ25lcjIwMjIuY3JsMCcGA1UdIAQgMB4wCAYGYIJkZAIDMAgGBmCCZGQCAjAIBgZggmRkCgEwDAYDVR0TAQH/BAIwADAqBgNVHSUEIzAhBggrBgEFBQcDBAYJKoZIhvcvAQEFBgorBgEEAYI3CgMMMCUGA1UdEQQeMByBGmRuYXlha0BkaWdpdGFsaW5kaWEuZ292LmluMA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAQEAfmebPU8awacmsPZGr7M63sAuHdmbfIQDI3ZmUFBc0IRA1LSFcYCTDixhBXEYmpbB1gqSIC6kM2FsT42ZGwKaGZVBc/zryDJgJ8cr5EJyNA6cmRCk9fCSjXMvXJo4pZ1lSh+eAKWNbLkCdtFm4XZWpYU2UYI+wU6v5ZGWaNsNLOh05P9Eigoutfy0lhvZgE0gRXv8OgI6sSSJQW2uoVmUEDorX44cCqPLuCUIuq48G9xPpuHh2sH/RyVkAysGtN7TkmbZrqeVOSn+KVYbdyBWEF3zYUvPBndpXQUiKMG4kdYjvK08FZAfrF7fCYqyym+jKRBezoaS3AS67QiO4uTSyg==",
+                          "MIIFNDCCAxygAwIBAgIQdiQz69smdlqFYM0KqC/hFzANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMDIxMjA0MzdaFw00MjAyMDIxMjA0MzdaMDoxCzAJBgNVBAYTAklOMRIwEAYDVQQKEwlJbmRpYSBQS0kxFzAVBgNVBAMTDkNDQSBJbmRpYSAyMDIyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv3EBudWC8HY0oSwtJZCqpjQTGpEewl3EdDqUORV0qoFp78mdR/vuATXI83G7nF9RLvmNjgQgKr/bMx6gPO4Y57bMjAsgwEzleFclZka/sqc68iN5rS3huhrCX6MEINLyDOQ71MRA7GJCaNL6E3j1438eTu011mlikeZYBdkhvfpAVjCw90w8wcWDmqx66Y561T/RiXyz2uEhBBZAD43gV58eXStOeOTwAzEZYMrmp232GfmQKabYRfdIRus1avyuGea2nICEsRHE8M2tdzwpGP7oIy2qHBFJJ+3AwmwQA4DjmDkJtCD+58awohQavRNhqjsGD+ZifG3VR4i6WrKv8OWqZzcZj3g3Elr5+fRMlz1GSqkWPBw1Ev8KWTHazSUKF7OMxm3XzyXxQnw7fZF9GOVtx3adpfRPqYGgtbOP34EVkz4wsHvNMrvUrYcKymdOrnkTjlX26fIHUJpKGYkLk9q0jhMNKs4Rn8lj4pJ7YF33/ND4bjpV0ex1EAQz0iZvT37OnxNiuAZ/+4Djf075UuNX2ecWnadOrN1r8NAParZIwUoSUnWhU8TqAWWRqzFURHUZuOMQcA0geg4c9zqtBoUPgtQksbIAEsEXmDuRpwSIFjEkK11f5Eemfmfdg37KyIjQ67TRTmBA+kT9Q5JIm/e7m1ILg/HKckgLUOCnAMsCAwEAAaM2MDQwDwYDVR0TAQH/BAUwAwEB/zARBgNVHQ4ECgQITjtINlziX30wDgYDVR0PAQH/BAQDAgEGMA0GCSqGSIb3DQEBCwUAA4ICAQCdbE8d1c1DysKtrtYlApYIXTlY3N2XHNQ6gKoaVWsKa1TJ/ovrT+FV3bmQLet3aSoEG6pTe/vLZSg8WiF7cn7WuF4XlQS3yA2Uu8/cg/S4owqhQJp6K/Xg6UoSBad9Kog1H8deOfV8Nmb8a89zB4Yf8/AepId+Lr/3I6O7iub+PUT2QBXnksa+cf0yf+49GhyMCILZvctNSQd4Vxr9EgRvBARTrAgNQ9sEOJ6myOz4iTFR7T2pIFP8Cp15e8jEVI1q4IuHu3XlwJNk9f5k3gbwrzoy9P5rP8voQU3u9wh62JZa9U63b+u/Ur1tsKb5Lx0YUedtHvpIiIRurEPxumW0twjrx8TrAcXRrViSL7dsXAoYC0dXo154EE8jBAzgIIur7tJizxgXDEn4i2pu8Yd615YML9ii5BooEJ2j6fQ0nzyPRmx1Egw2Fjlgzzceai4TUOcaCKab86yyu5MZIp+BiPR840nw5MggbRgYH2nFRBA70toVm4VFlbZs3reGmaICm4ST6R395OxYS1iYBm5kXm9tLb4pkIhUxrkgyuiwE+DsWceBjHAYaXnCgUGKtiG9tfBMUw3fChoPb9L1yKdNof3zXDdTloMqEpO4BFrmjco8kt1v0LUQPhNZmQP4nqd4Hqx2384nPmWDXbQ+eePyxRteYGY0hJeDLVpyeYG8VQ==",
+                          "MIIFyzCCA7OgAwIBAgIQRwYH7tCkAM8CDtcmynPsqTANBgkqhkiG9w0BAQsFADA6MQswCQYDVQQGEwJJTjESMBAGA1UEChMJSW5kaWEgUEtJMRcwFQYDVQQDEw5DQ0EgSW5kaWEgMjAyMjAeFw0yMjAyMTYxMDUzNDhaFw0zMjAyMTYxMDUzNDhaMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhUJbYvOXXCf/TT2UMLOI7HmLemOSWsQayMzc95KUL6KHGhAECDTWz07d1pSA6DhKUp49+uWOUMq/enOZKRQAtdBocQRDDev51FHSesSGVrPASLmxozR/ES4/AF11PyeHsefVMnkzKvK6cdAraK417DC4F6uCVM+wj/3kGl7COHqpEj1g5/XKkRlq/3PIL/4m7NLq2/TIcicgxUjHOSqtHrNW8vDdPD64c2yzMkozzjIZLu6Cv/Of+DGoN2oSiukWIaQx1VSijasJwykPx435I9sqzjaGja4yI5ox+NbjJnWGmwzncKLBVfkoP5c4whIJ9E+EF0DoZs/kXb+wWiMQwIDAQABo4IBLzCCASswEgYDVR0TAQH/BAgwBgEB/wIBATARBgNVHQ4ECgQIScvUu13lnDMwEgYDVR0gBAswCTAHBgVggmRkAjATBgNVHSMEDDAKgAhOO0g2XOJffTCBgAYIKwYBBQUHAQEEdDByMB4GCCsGAQUFBzABhhJodHRwOi8vb2N2cy5nb3YuaW4wUAYIKwYBBQUHMAKGRGh0dHA6Ly93d3cuY2NhLmdvdi5pbi9jY2Evc2l0ZXMvZGVmYXVsdC9maWxlcy9maWxlcy9DQ0FJbmRpYTIwMjIuY2VyMA4GA1UdDwEB/wQEAwIBBjBGBgNVHR8EPzA9MDugOaA3hjVodHRwOi8vY2NhLmdvdi5pbi9ydy9yZXNvdXJjZXMvQ0NBSW5kaWEyMDIyTGF0ZXN0LmNybDANBgkqhkiG9w0BAQsFAAOCAgEAnDRRXSvn13oweNwVHik4deI8Dq4blgsAn12qq8iOQwdweqQROakPy+Y8rUDG/UX+1D27XUorlc0rStD4/+c1nEXBXKvth1ij/hMzVn/8Lev0uWloGO3lUhfYLMOZgSf8EFSZoG7hotc4E9hj2AehKgfFPvJMBWNn7VsgimwBE4bDVLtn0dFVJWf22LN2CJmwx1MATtnIs0Bot0qLXbfDpq1oefh6vL+RR+XDfYaAsIOmuZD5Pm4cgJ4EKThcCm9s+IucjbzaZgSkyoe6NmKT1o3+l3W9u1jNR2ABS8yzjqLb6MqGCdewlasb1cltwl1LANENnDge7xEGkE4MHC5Oa0ihxEvkWrM+ko8QT9S4dwuQNa4rJx7Ak9sBgag8WHGHgyJTYvv1ViSnv7UA5GdCZyJwJro4HbenfNyU2iJ9b5ZMIX5OXbIDJtS6iCCt/DyaWAQW2riws3xea9+PfvO4M5en3GT6zCK3evIbcIo/uIp8WYNBPK2LKJulYpDWU2q8P0P3q6ykzRwhNTm47PoE3m7KubMHpCcFhNL7p7jTZCoLENt4zaAOCNeq/OVcVr9yTRM231ciiDyt6c1OCfF693zuUkl1Y7nORkQgTQDT0wKY7lgMKmZJ7w9fzgx+R4HHQr1dhE7pf5uLMKVFd//gsNZ4bgFdHu47YlGX3rQXXlo=",
+                          "MIIE/zCCA+egAwIBAgIGaS+ORfU0MA0GCSqGSIb3DQEBCwUAMIHVMQswCQYDVQQGEwJJTjEiMCAGA1UEChMZU2lmeSBUZWNobm9sb2dpZXMgTGltaXRlZDEdMBsGA1UECxMUQ2VydGlmeWluZyBBdXRob3JpdHkxDzANBgNVBBETBjYwMDExMzETMBEGA1UECBMKVGFtaWwgTmFkdTEhMB8GA1UECRMYTm8uNCwgUmFqaXYgR2FuZGhpIFNhbGFpMR0wGwYDVQQzExRJSSBGbG9vciwgVGlkZWwgUGFyazEbMBkGA1UEAxMSU2FmZVNjcnlwdCBDQSAyMDIyMB4XDTIyMDIxODAzNTUyOVoXDTMyMDIxNjA5NTM0OFowdzELMAkGA1UEBhMCSU4xIjAgBgNVBAoTGVNpZnkgVGVjaG5vbG9naWVzIExpbWl0ZWQxDzANBgNVBAsTBlN1Yi1DQTEzMDEGA1UEAxMqU2FmZVNjcnlwdCBzdWItQ0EgZm9yIERvY3VtZW50IFNpZ25lciAyMDIyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvEFENGRPNl5cZxGZfsOCVL3JIXp2yQpUkwHK1Lgp1GTihg2nfB0wnjrC1rLN12DQ1IdN/b1twM62WROKwJqKAXWMLAzhx5dcOZpBoY/sFILLlZnd4yYC8p1GPz7QJ30vuBeLSCSx6vVqZFIjuJce9Rrn2IHg4asTbzQ033obSdI+d9ghsULSHHbx2ZOA/S8NGGc4242EOemN/hCHfWr4QqvrLI6e4qPDpDPUs2QxvFEflTmxiMGnaMFCC20qE5Sf50kzNFsP9L7siFUNxOdQsE+j9BpVxBYMs3p3XPwjaEqaqa/aa+mmEOCDiRs10wPT8p3nDEi5GAl0ui2ypTYTlwIDAQABo4IBMDCCASwwEwYDVR0jBAwwCoAIScvUu13lnDMwEQYDVR0OBAoECEzEC7kvPc60MIGHBggrBgEFBQcBAQR7MHkwPgYIKwYBBQUHMAKGMmh0dHBzOi8vd3d3LnNhZmVzY3J5cHRuZXcuY29tL1NhZmVTY3J5cHRDQTIwMjIuY2VyMDcGCCsGAQUFBzABhitodHRwOi8vb2NzcC5zYWZlc2NyeXB0LmNvbS9TYWZlU2NyeXB0Q0EyMDIyMEAGA1UdHwQ5MDcwNaAzoDGGL2h0dHA6Ly9jcmwyLnNhZmVzY3J5cHQuY29tL1NhZmVTY3J5cHRDQTIwMjIuY3JsMBIGA1UdIAQLMAkwBwYFYIJkZAIwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwDQYJKoZIhvcNAQELBQADggEBAKm3ERUBAd0brn8VmeXUcBZExQWZfHmgRQGbgRctQ6n1Yf+DJoGO9maQPuUEcaen7Deoc2SE+iaX182CF4XVjV5I6iGRjuowDaWn0K4qgd5a92/7vSKt7DL8uqAXYxFzXCTA1DuKYlV6k4+A18nX+/wVMTVgLqiUIuccvoS+sVXXf7440O/Qtr+YehIN6raPaXAdsfvCWczpQOMSM3Bv2jmU2j7aM0cFKRxPa5CtQ7Y2/yEIPqk1+ZwsqOCdc9vT6q2JkjgpgPF7zvEliTvFdWKAExlada3GEcJQ/bpXLPs1Pqm9qGDd33WHXh92NS3OAJ8volK7CiOIK2dmgDmHOts="
+                        ],
+                        "X509SubjectName": [
+                          "CN=DS NATIONAL E-GOVERNANCE DIVISION 1,ST=DELHI,postalCode=110003,OU=NATIONAL E-GOVERNANCE DIVISION,O=NATIONAL E-GOVERNANCE DIVISION,C=IN",
+                          "CN=CCA India 2022,O=India PKI,C=IN",
+                          "CN=SafeScrypt CA 2022,houseIdentifier=II Floor, Tidel Park,street=No.4, Rajiv Gandhi Salai,ST=Tamil Nadu,postalCode=600113,OU=Certifying Authority,O=Sify Technologies Limited,C=IN",
+                          "CN=SafeScrypt sub-CA for Document Signer 2022,OU=Sub-CA,O=Sify Technologies Limited,C=IN"
+                        ]
+                      }
+                    },
+                    "SignedInfo": {
+                      "Reference": {
+                        "URI": "",
+                        "Transforms": {
+                          "Transform": {
+                            "Algorithm": "http://www.w3.org/2000/09/xmldsig#enveloped-signature"
+                          }
+                        },
+                        "DigestValue": "LEbpp6NYGsCDhAF/yShdZTNMOUVtni7DdCXMIYdLq/A=",
+                        "DigestMethod": {
+                          "Algorithm": "http://www.w3.org/2001/04/xmlenc#sha256"
+                        }
+                      },
+                      "SignatureMethod": {
+                        "Algorithm": "http://www.w3.org/2000/09/xmldsig#rsa-sha1"
+                      },
+                      "CanonicalizationMethod": {
+                        "Algorithm": "http://www.w3.org/2001/10/xml-exc-c14n#"
+                      }
+                    },
+                    "SignatureValue": "GlWNJ1hGXMYbVqnWjUaDIWbLFmYUHibZDjrvIN4ljoHIcoMyMrd0o2VvmNx7agpk1KCPB0uFIe1x0KkDpo/voZmLJw44IYqSMAZAWGHeupw44ystwk/siK0rap+FTkFaP/Vmy+/WN/dezi+vGcGCQoIpc95GbSe4Lh5/8L3kGEIQYjJUhslT9XmDiTe9jZ3bWJJBPZntG1iwLQPdgjFG2uO86/fiXat0ga60+BSApNghiiojp9o74StdYMPfkZzX9xwYK5bxO2MqDDNzDpeoUJ753p/dxbZGfCIAZ7jWZVdoF+woGToLVwCG+aQL016GP8Z+5kxAHxU2TycqMUPXlQ=="
+                  },
+                  "issueDate": "",
+                  "validFromDate": "",
+                  "CertificateData": {
+                    "PAN": {
+                      "num": "HLHPM7762N",
+                      "verifiedOn": "06-10-2025 04:51:01"
+                    }
+                  }
+                },
+                "transaction_id": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+              },
+              "success": true,
+              "requestId": "9ca90dcc-99c1-47c8-b164-16c4c1dbd493",
+              "timestamp": "2025-12-23T08:06:21.895Z",
+              "serviceType": "digilocker-issued-file",
+              "responseTime": 945
+            },
+            "documentType": "pan",
+            "extractedData": {
+              "gender": "MALE",
+              "address": null,
+              "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+              "panNumber": "HLHPM7762N",
+              "dateOfBirth": "11-04-2004",
+              "fathersName": null,
+              "documentVerified": true
+            }
+          },
+          "fetchedAt": "2025-12-23T08:06:21.902Z",
+          "extractedData": {
+            "gender": "MALE",
+            "address": null,
+            "fullName": "SHEHZAAN ABDUL BASHIR MANSURI",
+            "panNumber": "HLHPM7762N",
+            "dateOfBirth": "11-04-2004",
+            "fathersName": null,
+            "documentVerified": true
+          }
+        }
+      ],
+      "digilocker": {
+        "consent": "Y",
+        "initiatedAt": "2025-12-23T08:05:38.858Z",
+        "redirectUri": "https://llmtech.in/f80d29bc-d7bc-4fdd-b8e1-9f808631cada",
+        "transactionId": "fc5f8e41-b3ae-42f2-9d71-16461cdfaab3"
+      },
+      "validationRequest": {
+        "status": "viewed",
+        "employeeName": "Shehzaan Mansuri",
+        "employeeEmail": "shehzaanmansuri1@gmail.com"
+      },
+      "documentsFetchedAt": "2025-12-23T08:06:21.946Z",
+      "extractedPersonalInfo": {
+        "dob": "11-04-2004",
+        "name": "Shehzaan Abdul Bashir Mansuri",
+        "gender": "M",
+        "addresses": {
+          "permanent": {
+            "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+            "pincode": "400083"
+          }
+        },
+        "documents": {
+          "pan": {
+            "number": "HLHPM7762N",
+            "verified": true
+          },
+          "aadhaar": {
+            "number": "xxxxxxxx8361",
+            "verified": true
+          }
+        }
+      }
+    },
+    "reviewedData": {
+      "addresses": {
+        "current": {
+          "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+          "country": "India",
+          "pincode": "400083",
+          "isChanged": false,
+          "originalAddress": null,
+          "referenceDocuments": []
+        },
+        "permanent": {
+          "address": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083",
+          "country": "India",
+          "pincode": "400083",
+          "isChanged": false,
+          "sameAsCurrent": true,
+          "originalAddress": null,
+          "referenceDocuments": []
+        },
+        "submittedAt": "2025-12-23T08:06:34.307Z"
+      },
+      "documents": {
+        "pan": {
+          "number": "HLHPM7762N",
+          "verified": true
+        },
+        "aadhaar": {
+          "number": "xxxxxxxx8361",
+          "verified": true
+        }
+      },
+      "reviewedAt": "2025-12-23T08:06:30.823Z",
+      "personalInfo": {
+        "email": "shehzaanmansuri1@gmail.com",
+        "phone": "9372968706",
+        "gender": "M",
+        "fullName": "Shehzaan Abdul Bashir Mansuri",
+        "dateOfBirth": "11-04-2004",
+        "fathersName": "Abdul Bashir Mansuri"
+      },
+      "updatedFields": [
+        "phone",
+        "fullName",
+        "fathersName",
+        "dateOfBirth",
+        "gender",
+        "email"
+      ]
+    }
+  },
+  "candidateOverview": {
+    "fullName": "Shehzaan Abdul Bashir Mansuri",
+    "email": "shehzaanmansuri1@gmail.com",
+    "phone": "9372968706",
+    "gender": "M",
+    "dateOfBirth": "11-04-2004",
+    "fathersName": "Abdul Bashir Mansuri",
+    "currentAddress": "C/O: Abdul Bashir Mansuri, 2nd Floor, 3454/262, Group No.2, Tagore Nagar, Vikhroli East, Mumbai, Mumbai Suburban, Maharashtra, 400083"
+  }
+}
